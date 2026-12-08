@@ -28,8 +28,12 @@
 - [ ] Add browser-level regression tests and a manual bilingual/mobile review.
 
 ## Phase 4 — CO and S/4HANA
-- Cost/profit centers, internal orders, product costing, Margin Analysis/CO-PA.
-- Universal Journal, Business Partner, ledgers, document splitting, Material Ledger, analytics, migration and release-specific concepts.
+- [x] Add nine bilingual CO lessons covering organisational structure, cost centres, activity types, allocations, internal orders, profit centres, product costing, WIP/variances, CO-PA/Margin Analysis and FI–CO integration.
+- [x] Add two bilingual advanced S/4HANA lessons covering Material Ledger/actual costing and embedded analytics/CDS reporting.
+- [x] Integrate all eleven lessons into the shared learning catalogue, learning path, search and existing progress features.
+- [x] Update curriculum map, README and phase status.
+- [ ] Complete technical-source review and Telugu terminology review.
+- [ ] Run TypeScript, lint and production build; smoke-test all 31 lessons and persistence.
 
 ## Phase 5 — Configuration Academy
 - On-Premise/Private Cloud IMG/SPRO learning where applicable.
