@@ -123,16 +123,18 @@ This is a syllabus map, not a claim that lessons are already written. Each topic
 - Transport/change management, cutover, reconciliation, go-live and production support.
 - Exact configuration paths, activity IDs, apps and settings must be verified for the named release, country and edition.
 
-### 12. End-to-end process integration
-- Procure-to-Pay (P2P).
-- Order-to-Cash (O2C).
-- Record-to-Report (R2R).
-- Acquire-to-Retire (A2R).
-- Bank-to-Book.
-- FI-MM integration: goods receipt, invoice receipt, valuation and account determination.
-- FI-SD integration: billing, revenue, tax and customer accounting.
-- FI-CO integration: cost objects, allocations and profitability.
-- Month-end and year-end close.
+### 12. End-to-end process integration — Phase 6 authored
+- Procure-to-Pay (P2P): requisition, PO, goods receipt, GR/IR, invoice verification, supplier payment and three-way match.
+- Order-to-Cash (O2C): sales order, delivery, goods issue, COGS, billing, receivables, incoming payment and clearing.
+- Record-to-Report (R2R): operational postings, journals, accruals, subledger reconciliation, trial balance and statements.
+- Acquire-to-Retire (A2R): asset acquisition, capitalisation, depreciation, transfer and retirement.
+- Bank-to-Book: statement import, matching, clearing, bank fees and reconciliation.
+- FI-MM integration: material valuation, goods movements, GR/IR and invoice differences.
+- FI-SD integration: goods issue, billing, revenue, tax and customer accounting.
+- FI-CO integration: cost centres, internal orders, profit centres, allocations and settlement.
+- Month-end/year-end close: close calendar, depreciation, currency valuation, accruals, reconciliations, review and carryforward.
+- Integrated distributor case study connecting purchasing, sales, inventory, FI, CO and close controls.
+- Phase 6 contains ten draft lessons; exact postings and activities require verification in the target SAP release and tenant.
 
 ### 13. Implementation and support skills
 - SAP Activate, discovery, fit-to-standard and requirements workshops.
