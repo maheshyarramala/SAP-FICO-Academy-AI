@@ -36,9 +36,14 @@
 - [ ] Run TypeScript, lint and production build; smoke-test all 31 lessons and persistence.
 
 ## Phase 5 — Configuration Academy
-- On-Premise/Private Cloud IMG/SPRO learning where applicable.
-- Public Cloud configuration activities, CBC/configuration environment and supported apps.
-- Guided configuration exercises, dependencies, validation and troubleshooting.
+- [x] Add six On-Premise / Private Cloud lessons: IMG/SPRO lifecycle, enterprise structure, FI foundations, AP/AR, assets/banks/India localisation and CO configuration.
+- [x] Add four Public Cloud lessons: CBC/workspaces, scope and organisational structure, configuration activities/roles, transports and extensibility.
+- [x] Add three cross-edition consultant lessons: fit-to-standard, FI/CO blueprint and integration, testing/cutover/production support.
+- [x] Add English/Telugu explanations, exercises, bilingual quizzes, edition caveats and SAP Help/Learning references.
+- [x] Integrate the 13 lessons into the shared catalogue, learning path, search and existing learning features.
+- [x] Update README, curriculum map and phase status.
+- [ ] Pass TypeScript, lint and production build in GitHub Actions.
+- [ ] Complete manual UI, source, Telugu and hands-on tenant review.
 
 ## Phase 6 — End-to-end business processes
 - Procure-to-Pay, Order-to-Cash, Record-to-Report, Acquire-to-Retire, Bank-to-Book.
