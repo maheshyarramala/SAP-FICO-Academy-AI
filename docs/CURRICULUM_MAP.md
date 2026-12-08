@@ -145,10 +145,10 @@ This is a syllabus map, not a claim that lessons are already written. Each topic
 - Change requests, transports, documentation and stakeholder communication.
 - Realistic project scenarios and ethical interview storytelling.
 
-## Lesson quality standard
+### 14. Source-informed Finance Configuration & Project Delivery — 14 lessons added\n- Project preparation, greenfield/brownfield approach and team governance.\n- Requirements analysis, fit-gap decisions and localization.\n- Global FI settings: organization, ledgers, currencies and taxes.\n- G/L master data, document splitting, automatic postings and financial close.\n- AP and AR Business Partner processes, invoices, payments and open-item management.\n- Asset Accounting structures, account determination, depreciation and lifecycle.\n- Bank Accounting, automatic payments and electronic bank statements.\n- CO cost elements, cost centres, allocations, internal orders and profit centres.\n- Profitability Analysis, product costing, Material Ledger and Group Reporting.\n- Finance migration, testing, cutover, go-live and hypercare.\n\nThese lessons are informed by Stoil Jotev, *Configuring SAP S/4HANA Finance* (SAP PRESS, 2019), with chapter/page citations. They are original educational summaries, not reproduced book content. All are marked review-needed because the source is from 2019; validate technical steps against the target S/4HANA release, deployment edition and country.\n\n## Lesson quality standard
 
 A lesson is not complete unless it includes:
-- Objectives, prerequisites, detailed explanation and Telugu explanation.
+- Objectives, prerequisites and detailed English explanation.
 - A realistic business example and worked steps.
 - Journal entries when accounting impact exists.
 - SAP execution/configuration context and deployment-edition label.
