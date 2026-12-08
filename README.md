@@ -10,8 +10,8 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - Phase 3: SAP Financial Accounting (FI) content implemented directly on `main`; automated checks passed. Manual browser and content review remain outstanding.
 - Phase 4: SAP Controlling (CO) and advanced S/4HANA content implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions. Manual browser and content review remain outstanding.
 - Phase 5: SAP Configuration Academy implemented directly on `main`; automated checks passed. Manual review remains outstanding.
-- Phase 6: End-to-End Business Processes implemented directly on `main`; automated validation is pending.
-- Phase 7: Practical Scenario Lab implemented directly on `main`; automated validation is pending.
+- Phase 6: End-to-End Business Processes implemented directly on `main`; TypeScript, ESLint and production build passed. Manual review remains outstanding.
+- Phase 7: Practical Scenario Lab implemented directly on `main`; TypeScript, ESLint and production build passed. Manual review remains outstanding.
 
 ## Available learning content
 
