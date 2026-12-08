@@ -88,13 +88,13 @@ function AppShell() {
           <Route path="/learning-path" element={<LearningPath language={language} learning={learning} />} />
           <Route path="/courses" element={<LearningPath language={language} learning={learning} />} />
           <Route path="/lesson/:lessonId" element={<LessonPage language={language} learning={learning} toggleBookmark={toggleBookmark} completeLesson={completeLesson} saveNote={saveNote} saveScore={saveScore} />} />
-          <Route path="/practice" element={<PracticePage language={language} learning={learning} />} />
+          <Route path="/practice" element={<PracticePage learning={learning} />} />
           <Route path="/scenario-lab" element={<ScenarioLab language={language} />} />
           <Route path="/ai-tutor" element={<AITutor language={language} />} />
           <Route path="/videos" element={<YouTubeAcademy language={language} />} />
           <Route path="/interviews" element={<InterviewPrep language={language} />} />
           <Route path="/career" element={<CareerCenter language={language} />} />
-          <Route path="/notes" element={<NotesPage language={language} learning={learning} />} />
+          <Route path="/notes" element={<NotesPage learning={learning} />} />
           <Route path="*" element={<ComingSoon title={pageTitle} />} />
         </Routes></div>
       </main>
@@ -121,11 +121,11 @@ function Stat({ icon, label, value, detail }: { icon: ReactNode; label: string; 
 
 function LearningPath({ language, learning }: { language: Language; learning: LearningState }) {
   return <div className="learning-page"><div className="page-intro"><div className="eyebrow">BEGINNER → ADVANCED</div><h1>{'Your learning path'}</h1><p>{'Build your foundation in the right order, starting with accounting before moving into SAP processes.'}</p><div className="path-progress"><div><strong>{learning.completed.length} / {lessons.length}</strong><span> lessons completed</span></div><div className="progress-track"><span style={{ width: `${learning.completed.length / lessons.length * 100}%` }} /></div></div></div>
-    {lessonModules.map((module, index) => { const moduleLessons = lessons.filter((lesson) => lesson.moduleId === module.id); return <section className="path-module" key={module.id}><div className="path-module-heading"><span className="module-number">{String(index + 1).padStart(2, '0')}</span><div><h2>{module.title}</h2><p>{module.description}</p></div><span className="module-count">{moduleLessons.length} lessons</span></div>{moduleLessons.length ? <div className="lesson-list">{moduleLessons.map((lesson, lessonIndex) => <LessonRow key={lesson.id} lesson={lesson} language={language} complete={learning.completed.includes(lesson.id)} index={lessonIndex} />)}</div> : <div className="module-locked"><Clock3 size={16} /> Detailed SAP & ERP lessons are scheduled for the next content release.</div>}</section> })}
+    {lessonModules.map((module, index) => { const moduleLessons = lessons.filter((lesson) => lesson.moduleId === module.id); return <section className="path-module" key={module.id}><div className="path-module-heading"><span className="module-number">{String(index + 1).padStart(2, '0')}</span><div><h2>{module.title}</h2><p>{module.description}</p></div><span className="module-count">{moduleLessons.length} lessons</span></div>{moduleLessons.length ? <div className="lesson-list">{moduleLessons.map((lesson, lessonIndex) => <LessonRow key={lesson.id} lesson={lesson} complete={learning.completed.includes(lesson.id)} index={lessonIndex} />)}</div> : <div className="module-locked"><Clock3 size={16} /> Detailed SAP & ERP lessons are scheduled for the next content release.</div>}</section> })}
   </div>
 }
 
-function LessonRow({ lesson, language, complete, index }: { lesson: Lesson; language: Language; complete: boolean; index: number }) {
+function LessonRow({ lesson, complete, index }: { lesson: Lesson; complete: boolean; index: number }) {
   return <NavLink to={`/lesson/${lesson.id}`} className="lesson-row"><span className={`lesson-index ${complete ? 'done' : ''}`}>{complete ? <Check size={15} /> : String(index + 1).padStart(2, '0')}</span><span className="lesson-row-copy"><strong>{lesson.title}</strong><small>{lesson.subtitle}</small></span><span className="lesson-duration"><Clock3 size={13} /> {lesson.minutes} min</span><span className={`lesson-status ${complete ? 'completed' : ''}`}>{complete ? 'Completed' : 'Start lesson'}</span><ArrowRight size={16} /></NavLink>
 }
 
@@ -148,24 +148,24 @@ function LessonPage({ language, learning, toggleBookmark, completeLesson, saveNo
     <div className="lesson-content">{lesson.sections.map((section) => <section className="lesson-section" key={section.heading}><h2>{section.heading}</h2><div className="bilingual-block"><div><span className="language-label">ENGLISH</span>{section.english.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></div></section>)}</div>
     <section className="takeaways-card"><h2>{'Key takeaways'}</h2><ul>{(lesson.keyTakeaways).map((item) => <li key={item}>{item}</li>)}</ul></section>
     <section className="exercise-card"><div className="eyebrow">PRACTICAL EXERCISE</div><h2>{'Try it yourself'}</h2><p>{lesson.exercise}</p></section>
-    <Quiz lesson={lesson} language={language} selected={selected} setSelected={setSelected} submitted={submitted} setSubmitted={setSubmitted} onScore={(value) => saveScore(lesson.id, value)} />
+    <Quiz lesson={lesson} selected={selected} setSelected={setSelected} submitted={submitted} setSubmitted={setSubmitted} onScore={(value) => saveScore(lesson.id, value)} />
     <section className="notes-card"><div><h2>My lesson notes</h2><p>Private to this browser on this device.</p></div><textarea value={note} onChange={(event) => setNote(event.target.value)} placeholder="Write your own explanation, questions or examples..." /><button className="outline-button" onClick={() => saveNote(lesson.id, note)}>Save notes</button></section>
     <div className="lesson-complete-bar"><div>{completed ? <><CheckCircle2 size={18} /> <span><strong>Lesson completed</strong><small>Your progress is saved on this device.</small></span></> : <><BookOpenCheck size={18} /> <span><strong>Finished this lesson?</strong><small>Mark it complete to update your learning progress.</small></span></>}</div><button className="primary-button" onClick={() => { completeLesson(lesson.id); if (nextLesson) navigate(`/lesson/${nextLesson.id}`); else navigate('/learning-path') }}>{completed ? (nextLesson ? 'Next lesson' : 'Back to path') : 'Mark as complete'} <ArrowRight size={15} /></button></div>
     <section className="source-list"><strong>Further reading</strong>{lesson.sources.map((source) => <a href={source.url} target="_blank" rel="noreferrer" key={source.url}>{source.label} <ArrowRight size={12} /></a>)}<small>Content status: {lesson.status}. {lesson.edition} Verify technical and statutory details against current authoritative sources before using in a live SAP project.</small></section>
   </article>
 }
 
-function Quiz({ lesson, language, selected, setSelected, submitted, setSubmitted, onScore }: { lesson: Lesson; language: Language; selected: Record<number, number>; setSelected: (value: Record<number, number>) => void; submitted: boolean; setSubmitted: (value: boolean) => void; onScore: (value: number) => void }) {
+function Quiz({ lesson, selected, setSelected, submitted, setSubmitted, onScore }: { lesson: Lesson; selected: Record<number, number>; setSelected: (value: Record<number, number>) => void; submitted: boolean; setSubmitted: (value: boolean) => void; onScore: (value: number) => void }) {
   const score = lesson.quiz.filter((question, index) => selected[index] === question.answer).length
   return <section className="quiz-card"><div className="eyebrow">KNOWLEDGE CHECK</div><h2>{'Check your understanding'}</h2><p>{'Choose one answer for each question. You can review the explanations after submitting.'}</p>{lesson.quiz.map((question, index) => <div className="quiz-question" key={question.question}><h3>{index + 1}. {question.question}</h3><div className="quiz-options">{(question.options).map((option, optionIndex) => { const isCorrect = submitted && optionIndex === question.answer; const isWrong = submitted && selected[index] === optionIndex && optionIndex !== question.answer; return <button key={option} disabled={submitted} className={`quiz-option ${selected[index] === optionIndex ? 'chosen' : ''} ${isCorrect ? 'correct' : ''} ${isWrong ? 'wrong' : ''}`} onClick={() => setSelected({ ...selected, [index]: optionIndex })}><span className="option-letter">{String.fromCharCode(65 + optionIndex)}</span>{option}{isCorrect && <Check size={15} />}</button> })}</div>{submitted && <div className="quiz-explanation"><strong>{selected[index] === question.answer ? 'Correct' : 'Review this concept'}</strong><p>{question.explanation}</p></div>}</div>)}<div className="quiz-footer">{submitted ? <><strong>Score: {score} / {lesson.quiz.length}</strong><button className="outline-button" onClick={() => { setSelected({}); setSubmitted(false) }}>Try again</button></> : <button className="primary-button" disabled={Object.keys(selected).length !== lesson.quiz.length} onClick={() => { setSubmitted(true); onScore(Math.round(score / lesson.quiz.length * 100)) }}>Submit answers <ArrowRight size={15} /></button>}</div></section>
 }
 
-function PracticePage({ language, learning }: { language: Language; learning: LearningState }) {
+function PracticePage({ learning }: { learning: LearningState }) {
   return <div className="learning-page"><div className="page-intro"><div className="eyebrow">PRACTICE & REVIEW</div><h1>{'Practice & quizzes'}</h1><p>Review the concepts you have studied. Your best score for each lesson is stored locally.</p></div><div className="practice-grid">{lessons.map((lesson) => <div className="practice-card" key={lesson.id}><div><span className="eyebrow">{lesson.module}</span><h3>{lesson.title}</h3><p>{lesson.quiz.length} questions · {learning.quizScores[lesson.id] !== undefined ? `Best score: ${learning.quizScores[lesson.id]}%` : 'Not attempted yet'}</p></div><NavLink to={`/lesson/${lesson.id}`} className="outline-button">Open quiz <ArrowRight size={14} /></NavLink></div>)}</div></div>
 }
 
 
-function NotesPage({ language, learning }: { language: Language; learning: LearningState }) {
+function NotesPage({ learning }: { learning: LearningState }) {
   const noteLessons = lessons.filter((lesson) => (learning.notes[lesson.id] ?? '').trim().length > 0)
   const bookmarkedLessons = lessons.filter((lesson) => learning.bookmarks.includes(lesson.id))
   return <div className="learning-page"><div className="page-intro"><div className="eyebrow">YOUR PERSONAL REVISION SPACE</div><h1>{'My notes & bookmarks'}</h1><p>{'Your lesson notes and saved lessons stay in this browser on this device.'}</p></div>
