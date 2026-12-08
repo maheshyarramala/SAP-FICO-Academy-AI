@@ -1,6 +1,6 @@
 import {
   BookOpen, BrainCircuit, BriefcaseBusiness, CalendarDays, ChartNoAxesCombined,
-  CircleHelp, GraduationCap, House, Layers3, Library, NotebookPen, PlayCircle,
+  GraduationCap, House, Layers3, Library, NotebookPen, PlayCircle,
   Settings2, Sparkles, Target,
 } from 'lucide-react'
 
