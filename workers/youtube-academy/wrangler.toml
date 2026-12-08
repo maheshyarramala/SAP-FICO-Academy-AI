@@ -1,0 +1,13 @@
+name = "sap-fico-youtube-academy"
+main = "src/index.ts"
+compatibility_date = "2026-12-08"
+
+# Create a Cloudflare Rate Limiting binding and add its generated namespace ID.
+# [[unsafe.bindings]]
+# name = "RATE_LIMITER"
+# type = "ratelimit"
+# namespace_id = "REPLACE_WITH_YOUR_RATE_LIMIT_NAMESPACE_ID"
+# simple = { limit = 10, period = 60 }
+
+[vars]
+ALLOWED_ORIGIN = "https://YOUR-DEPLOYED-ACADEMY-DOMAIN"
