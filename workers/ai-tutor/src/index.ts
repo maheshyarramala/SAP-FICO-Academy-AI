@@ -32,7 +32,7 @@ Use the supplied course context as the first reference. Distinguish general acco
 Course context JSON: ${context}
 Recent conversation JSON: ${history}
 Question: ${body.question}`
-  const model=env.GEMINI_MODEL||'gemini-2.0-flash'
+  const model=env.GEMINI_MODEL||'gemini-2.5-flash'
   const upstream=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':env.GEMINI_API_KEY},body:JSON.stringify({contents:[{role:'user',parts:[{text:system}]}],generationConfig:{temperature:0.3,maxOutputTokens:1800}})})
   const result=await upstream.json() as {candidates?:{content?:{parts?:{text?:string}[]}}[];error?:{message?:string}}
   if(!upstream.ok)return json({error:upstream.status===429?'AI provider quota or rate limit reached.': 'AI provider request failed: '+(result.error?.message||'unknown error')},502,origin)
