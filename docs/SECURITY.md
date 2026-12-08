@@ -52,3 +52,13 @@
 - No sensitive data in telemetry.
 - Secret scanning in CI and GitHub repository.
 - Backups and restore tested before relying on cloud sync.
+
+
+## Phase 8 AI Tutor implementation
+
+- The Gemini API key belongs only in the Cloudflare Worker secret named `GEMINI_API_KEY`; never use a `VITE_*` variable for it.
+- The browser sends questions and selected course context to the configured Worker endpoint. Do not send sensitive/confidential information.
+- The Worker enforces exact-origin CORS and request limits and fails closed if the per-IP rate-limiter binding is missing.
+- The public Worker URL is not an authentication mechanism. Apply provider quota/budget controls and monitor abuse before public launch.
+- Chat is transient in page memory; it is not persisted to localStorage or a database.
+- See [AI Tutor deployment guide](AI_TUTOR_DEPLOYMENT.md) for configuration and validation.
