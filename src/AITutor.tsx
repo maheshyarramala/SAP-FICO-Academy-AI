@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState, type FormEvent } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
 import { ArrowUp, BookOpen, Bot, CheckCircle2, CircleAlert, LoaderCircle, RotateCcw, ShieldCheck, Sparkles, UserRound } from 'lucide-react'
 import { lessons, type Lesson } from './data/lessons'
 
@@ -41,7 +41,6 @@ export default function AITutor({language}:{language:Language}) {
  const [error,setError]=useState('')
  const [showSources,setShowSources]=useState(true)
  const scrollRef=useRef<HTMLDivElement>(null)
- const related=useMemo(()=>messages.length?retrieve(messages[messages.length-1].content):[],[messages])
  const send=async(text:string)=>{
   const question=text.trim(); if(!question||loading)return
   if(!endpoint){setError(te?'AI Tutor Backend ఇంకా Configure కాలేదు. Deployment Guide చూడండి.':'The AI Tutor backend is not configured yet. See the deployment guide.');return}
