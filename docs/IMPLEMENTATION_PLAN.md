@@ -14,9 +14,11 @@
 - No AI keys or backend credentials required.
 
 ## Phase 2 — Accounting and SAP fundamentals
-- Deliver beginner accounting course content and SAP/ERP foundations.
-- Add lesson reader, bilingual display, search, progress, bookmarks, and notes.
-- Add foundational quizzes with explanations and review.
+- [x] Deliver 11 bilingual beginner accounting and SAP/ERP foundation lessons (6 accounting, 5 SAP).
+- [x] Add lesson reader, course library, roadmap, bilingual display, search, progress, bookmarks and notes.
+- [x] Add foundational quizzes with explanations, saved best scores and practice review.
+- [ ] Add browser E2E coverage and complete a manual responsive smoke test.
+- [ ] Review and merge only after CI passes.
 
 ## Phase 3 — Complete SAP FI
 - General Ledger, AP, AR, Asset Accounting, Bank Accounting, tax concepts for India.
