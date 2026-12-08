@@ -1,5 +1,10 @@
 # Phase Status
 
+## Product language decision — English only
+
+**Decision (2026-12-08):** The learner-facing product is English-only. The EN/TE language switch and Telugu lesson display have been removed; the application always renders English. Legacy Telugu fields remain in source data for now and are not displayed. Their physical deletion is not claimed as complete.
+
+
 Last updated: 2026-12-08
 
 ## Phase 0 — Planning and architecture
@@ -56,7 +61,7 @@ Last updated: 2026-12-08
 - FI lessons are included in the shared lesson catalogue and learning path.
 - Lesson counts, completion progress, search, practice, bookmarks and notes use the existing learning features.
 - Fixed duplicate SAP foundation entries by using the unified catalogue once.
-- FI lessons are marked draft pending detailed technical and Telugu terminology review.
+- FI lessons are marked draft pending detailed technical and English terminology review.
 
 ### Limitations and remaining work
 
@@ -228,7 +233,7 @@ Last updated: 2026-12-08
 
 ## Phase 7 — Practical Scenario Lab
 
-**Status: Implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48073613659`. Manual browser and bilingual review remain outstanding.**
+**Status: Implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48073613659`. Manual browser and English editorial review remain outstanding.**
 
 ### Interactive learning cases
 
@@ -400,7 +405,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 - No package lockfile is currently committed. A reproducible dependency lock and dependency-advisory review are required before formal production release.
 - CSP `connect-src` currently allows HTTPS because optional Worker hosts are selected at deployment time. Tighten this directive to the exact deployed origins before public production launch.
 - No live deployment has been performed by this phase. Hosting account, domain, DNS and provider configuration remain the owner's actions.
-- Lesson source accuracy, SAP release caveats, Telugu translation quality and statutory/tax content still require human subject-matter review.
+- Lesson source accuracy, SAP release caveats, English editorial quality and statutory/tax content still require human subject-matter review.
 
 ### Automated checks
 
@@ -410,7 +415,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 ### Manual release checklist
 
 - [ ] Desktop and mobile route/navigation checks, including direct URL refresh.
-- [ ] EN/TE switching, text overflow, keyboard navigation and visible focus.
+- [ ] English-only display, text overflow, keyboard navigation and visible focus.
 - [ ] Lesson completion, bookmark, note, quiz and local-storage persistence.
 - [ ] Scenario, YouTube, interview and Career Center workflows/exports.
 - [ ] Deployed CSP/security headers and browser console/network review.
