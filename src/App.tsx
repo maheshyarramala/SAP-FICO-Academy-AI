@@ -5,7 +5,10 @@ import {
   Clock3, Command, GraduationCap, Menu, Play, Search, Sparkles, Target, X, Languages, Check,
 } from 'lucide-react'
 import { navigationGroups } from './data/navigation'
-import { lessons, lessonModules, type Lesson } from './data/lessons'
+import { lessons as accountingLessons, lessonModules, type Lesson } from './data/lessons'
+import { sapFoundationLessons } from './data/sap-foundations'
+
+const lessons: Lesson[] = [...accountingLessons, ...sapFoundationLessons]
 
 type Language = 'en' | 'te'
 type LearningState = { completed: string[]; bookmarks: string[]; notes: Record<string, string>; quizScores: Record<string, number> }
