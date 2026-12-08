@@ -54,9 +54,12 @@
 - [ ] Complete manual UI, SAP source, Telugu and hands-on tenant review.
 
 ## Phase 7 — Practical Scenario Lab
-- Simulated vendor/customer invoices and payments, GL, assets, depreciation, bank reconciliation, valuation, CO postings, intercompany and closing.
-- Explain expected accounting impact and score the learner's reasoning.
-- Explicitly state that this is a simulation, not a connected SAP tenant.
+- [x] Add six interactive cases: vendor invoice/payment, customer billing/receipt, asset depreciation, bank reconciliation, goods receipt/GR/IR and FI-CO allocation/period close.
+- [x] Add bilingual case briefs and accounting-impact summaries, three MCQs per case, immediate feedback and explanations.
+- [x] Add score calculation, retry flow and best-score persistence in browser localStorage.
+- [x] Integrate Scenario Lab navigation and responsive styling.
+- [ ] Pass TypeScript, ESLint and production build.
+- [ ] Complete desktop/mobile and Telugu manual smoke tests.
 
 ## Phase 8 — AI Tutor
 - Provider abstraction, secure proxy, optional BYOK, retrieval from verified course content.
