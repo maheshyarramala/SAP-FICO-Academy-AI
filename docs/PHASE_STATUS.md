@@ -4,7 +4,7 @@ Last updated: 2026-12-08
 
 ## Phase 0 — Planning and architecture
 
-**Status: Complete.** Documentation baseline is committed to `main`.
+**Status: Complete.** Architecture, curriculum, data model, security and free-tier planning are committed to `main`.
 
 ## Phase 1 — Foundation and premium UI
 
@@ -13,49 +13,70 @@ Last updated: 2026-12-08
 - React 19 + TypeScript + Vite foundation.
 - Responsive navy/electric-blue dashboard and navigation.
 - Strict TypeScript, ESLint and GitHub Actions CI.
-- Main-branch CI run `48063406393` passed dependency installation, type-check, lint and production build.
+- Main-branch CI passed dependency installation, type-check, lint and production build.
 
 ## Phase 2 — Accounting and SAP fundamentals
 
-**Status: Implemented on `phase-2-learning-core`; automated validation passed. Not merged.**
+**Status: Merged to `main` in PR #2.**
 
-### Current authored content
+- Six beginner Accounting Fundamentals lessons.
+- Five SAP & ERP Foundations lessons.
+- English and Telugu objectives, explanations, examples, exercises, key takeaways and quizzes.
+- Learning path, lesson reader, search, completion, bookmarks, notes and quiz-score persistence.
+- Browser localStorage only; no account or cross-device sync.
 
-- Six beginner accounting lessons covering accounting purpose, accounting equation, debit/credit, journal entries, ledger/trial balance and financial statements.
-- Five SAP & ERP foundation lessons covering ERP/SAP overview, S/4HANA deployment editions, organisational structure, master vs transaction data and FI integration.
-- 11 total lesson records across the two modules.
-- English and Telugu explanations, learning objectives, examples, key takeaways, exercises, quizzes with answer explanations and further-reading links.
-- SAP lessons include edition/release caveats and are labelled draft; no universal configuration paths or unsupported T-code claims are presented.
+## Phase 3 — SAP Financial Accounting (FI)
 
-### Implemented learning features
+**Status: Implemented directly on `main`; automated validation pending.**
 
-- Responsive learning path and lesson reader.
-- English/Telugu interface toggle; bilingual lesson content.
-- Search across the lesson catalogue.
-- Lesson completion tracking and dashboard progress.
-- Bookmarks and a dedicated Notes & Bookmarks page.
-- Personal lesson notes.
-- Quiz interaction, explanations and best-score tracking.
-- Browser localStorage persistence; no account or API key required.
+### Nine authored bilingual FI lessons
 
-### Limitations
+1. General Ledger Accounting in SAP S/4HANA.
+2. Accounts Payable: supplier invoices and payments.
+3. Accounts Receivable: customer billing and collections.
+4. Asset Accounting: acquisition, depreciation and retirement.
+5. Bank Accounting, house banks and bank reconciliation.
+6. India tax fundamentals in SAP FI: GST and TDS.
+7. Period-end and year-end closing in SAP FI.
+8. Ledgers, currencies and parallel accounting in S/4HANA.
+9. Document splitting, profit centres and financial reporting.
 
-- Local progress is browser/device-specific. No account, cloud sync, cross-device backup or export yet.
-- Content status is draft and should be reviewed against authoritative sources before use in a live SAP project.
-- This does not yet include complete FI, CO, India tax, configuration academy, end-to-end scenarios, AI tutor, YouTube integration, mock interviews or career tracker.
-- The app is a learning companion, not a connected SAP tenant or legal/tax advice service.
+### Learning content included
+
+- English and Telugu learning objectives and explanations.
+- Worked accounting-entry illustrations with INR examples.
+- Process walkthroughs, master-data concepts and key controls.
+- Exercises and three-question quizzes with answer explanations.
+- Common errors and troubleshooting guidance.
+- SAP edition/release caveats and further-reading links.
+- GST/TDS content is educational only; examples are hypothetical and are not legal/tax advice.
+
+### Catalogue and application integration
+
+- FI lessons are included in the shared lesson catalogue and learning path.
+- Lesson counts, completion progress, search, practice, bookmarks and notes use the existing learning features.
+- Fixed duplicate SAP foundation entries by using the unified catalogue once.
+- FI lessons are marked draft pending detailed technical and Telugu terminology review.
+
+### Limitations and remaining work
+
+- Configuration Academy is not yet implemented. Do not use this release as a step-by-step configuration manual.
+- Public Cloud and Private Cloud/On-Premise configuration tracks are not yet separated into guided exercises.
+- No connected SAP tenant, live posting, tax calculation engine, cloud sync, AI Tutor or YouTube integration.
+- Browser localStorage is device/browser-specific.
+- Manual browser, accessibility, responsive and Telugu terminology review remains outstanding.
 
 ### Validation gate
 
-- [x] TypeScript type-check — passed in GitHub Actions run `48066092388`.
-- [x] ESLint — passed in GitHub Actions run `48066092388`.
-- [x] Production build — passed in GitHub Actions run `48066092388`.
-- [ ] Manual browser smoke test for navigation, language toggle, lesson content, quizzes, completion, bookmarks and notes (not performed in this environment).
-- [ ] Review lesson terminology and Telugu translation quality before merge.
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Production build.
+- [ ] Manual smoke test of all 20 lessons, language toggle, quizzes, progress, bookmarks and notes.
+- [ ] Review GST/TDS disclaimers, accounting examples and SAP edition/release terminology.
 
-## Next actions
+## Next phases
 
-1. Resolve any CI failures.
-2. Review content quality and mobile behaviour.
-3. Open a pull request only after automated checks pass.
-4. Merge Phase 2 only after the release gate is satisfied.
+- Phase 4: Controlling (CO) and additional S/4HANA advanced concepts.
+- Phase 5: Edition-specific Configuration Academy.
+- Later phases: End-to-end scenarios, AI Tutor, YouTube Academy, interview preparation, Career Center and production QA.
+
