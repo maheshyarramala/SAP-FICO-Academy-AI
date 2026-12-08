@@ -285,3 +285,35 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 - [ ] Test English/Telugu, all six modes, retrieval, source links, CORS, size limits, rate limiting and provider errors.
 - [ ] Verify API key is absent from client bundle, source maps, browser storage and Git history.
 - [ ] Review answer quality against official SAP Help and release-specific sources.
+
+
+## Phase 9 — YouTube Academy
+
+**Status: Academy UI, curriculum topic tracks, local learning records and server-side YouTube Data API Worker source implemented directly on `main`. Frontend CI and live API deployment/testing are pending.**
+
+### Implemented
+
+- Added YouTube Academy at `/videos` using the existing navigation entry.
+- Added topic discovery for accounting, S/4HANA, GL, AP/AR, Asset Accounting, Bank Accounting, CO, configuration, integrated processes and interview preparation.
+- Added six structured learning tracks that guide topic searches.
+- Added video and playlist search UI, responsive result cards and privacy-enhanced YouTube embed playback.
+- Added saved video library, mark-watched state and per-video notes in browser localStorage.
+- Added direct YouTube Search fallback when the optional API endpoint is not configured.
+- Added a Cloudflare Worker adapter that keeps the YouTube Data API key server-side, checks exact-origin CORS, validates requests, requires per-IP rate limiting, limits results to eight and caches query/type results for six hours.
+- Added Worker configuration template, frontend endpoint variable and setup/quota/privacy guide.
+
+### Limitations and setup
+
+- The Worker source is committed but not deployed. API-powered search requires a Google Cloud project with YouTube Data API v3 enabled, a server-side `YOUTUBE_API_KEY` secret, Cloudflare rate-limiter binding, exact allowed origin and frontend `VITE_YOUTUBE_API_ENDPOINT`.
+- Without the endpoint, direct YouTube search opens externally; in-app results and embeds require API setup.
+- Search quota is consumed by YouTube Data API. Six-hour caching and per-IP rate limiting reduce repeat calls but do not guarantee unlimited use. Review Google's current quota and terms.
+- Third-party video availability, accuracy and embed permissions are controlled by publishers. No downloading, scraping or rehosting is implemented.
+- Saved items, watched IDs and notes are local to this browser and do not sync across devices.
+
+### Validation gate
+
+- [ ] TypeScript, ESLint and production build after Phase 9 changes.
+- [ ] Deploy Worker and test real video/playlist search and playback.
+- [ ] Test saved items across searches, watched state, notes and refresh persistence.
+- [ ] Test mobile layout, Telugu labels, accessibility, API quota/rate-limit errors and direct-search fallback.
+- [ ] Verify the API key is absent from browser bundles, source maps, browser storage and Git history.
