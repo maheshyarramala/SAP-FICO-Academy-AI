@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { Bookmark, BookmarkCheck, CheckCircle2, Clock3, ExternalLink, ListVideo, LoaderCircle, Play, Search, Youtube } from 'lucide-react'
+import { readLocalValue, writeLocalValue } from './storage'
 type Language='en'|'te'
 type Kind='video'|'playlist'
 type Item={id:string;kind:Kind;title:string;description:string;channel:string;thumbnail:string}
@@ -24,10 +25,10 @@ const tracks=[
 {id:'config',title:'Consultant configuration track',te:'Consultant Configuration Track',desc:'Configuration concepts and edition differences.',topic:'config'},
 {id:'process',title:'Integrated business processes',te:'Integrated Business Processes',desc:'Purchasing, sales, inventory, finance and close.',topic:'process'},
 {id:'career',title:'Prepare for SAP FICO interviews',te:'SAP FICO Interview Preparation',desc:'Revise concepts and practise consultant questions.',topic:'interview'}]
-function readSaved():Saved{try{const v=JSON.parse(localStorage.getItem(STORE)||'{}') as Partial<Saved>;return{watched:Array.isArray(v.watched)?v.watched:[],saved:Array.isArray(v.saved)?v.saved.filter((x):x is Item=>!!x&&typeof x.id==='string'&&typeof x.title==='string'):[],notes:v.notes&&typeof v.notes==='object'?v.notes:{}}}catch{return{watched:[],saved:[],notes:{}}}}
+function readSaved():Saved{try{const v=JSON.parse(readLocalValue(STORE)||'{}') as Partial<Saved>;return{watched:Array.isArray(v.watched)?v.watched:[],saved:Array.isArray(v.saved)?v.saved.filter((x):x is Item=>!!x&&typeof x.id==='string'&&typeof x.title==='string'):[],notes:v.notes&&typeof v.notes==='object'?v.notes:{}}}catch{return{watched:[],saved:[],notes:{}}}}
 export default function YouTubeAcademy({language}:{language:Language}){
 const te=language==='te',[topic,setTopic]=useState('accounting'),[query,setQuery]=useState(''),[kind,setKind]=useState<Kind>('video'),[items,setItems]=useState<Item[]>([]),[selected,setSelected]=useState<Item|null>(null),[saved,setSaved]=useState<Saved>(readSaved),[loading,setLoading]=useState(false),[error,setError]=useState(''),[searched,setSearched]=useState(false),[onlySaved,setOnlySaved]=useState(false)
-useEffect(()=>{localStorage.setItem(STORE,JSON.stringify(saved))},[saved])
+useEffect(()=>{writeLocalValue(STORE,JSON.stringify(saved))},[saved])
 const current=topics.find(t=>t.id===topic)||topics[0]
 const shown=onlySaved?saved.saved:items
 const direct='https://www.youtube.com/results?search_query='+encodeURIComponent(query||current.query)
