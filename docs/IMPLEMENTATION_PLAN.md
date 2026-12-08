@@ -22,8 +22,10 @@
 - [ ] Validate accessibility, mobile flows, persistence and CI before merge.
 
 ## Phase 3 — Complete SAP FI
-- General Ledger, AP, AR, Asset Accounting, Bank Accounting, tax concepts for India.
-- Include process flows, accounting entries, configuration context, integrations, and edition labels.
+- [x] Add nine bilingual FI lessons: General Ledger, AP, AR, Asset Accounting, Bank Accounting, India GST/TDS concepts, period/year-end close, ledgers/parallel accounting, and document splitting/profit-centre reporting.
+- [x] Include process explanations, illustrative accounting entries, exercises, quizzes, troubleshooting, source links and edition/release caveats.
+- [ ] Add guided configuration activities with separate Public Cloud and Private/On-Premise tracks.
+- [ ] Add browser-level regression tests and a manual bilingual/mobile review.
 
 ## Phase 4 — CO and S/4HANA
 - Cost/profit centers, internal orders, product costing, Margin Analysis/CO-PA.
