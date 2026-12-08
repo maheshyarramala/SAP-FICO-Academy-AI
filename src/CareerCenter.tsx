@@ -33,7 +33,6 @@ export default function CareerCenter({ language }: { language: Language }) {
  const [query,setQuery]=useState('')
  const [jd,setJd]=useState('')
  const [selectedSkills,setSelectedSkills]=useState<string[]>([])
- const [skillFilter,setSkillFilter]=useState('')
  const [notice,setNotice]=useState('')
  const saveJobs=(items:Job[])=>{setJobs(items);localStorage.setItem(JOB_KEY,JSON.stringify(items))}
  const updateResume=(key:keyof Resume,value:string)=>{const next={...resume,[key]:value};setResume(next);localStorage.setItem(RESUME_KEY,JSON.stringify(next))}
