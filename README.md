@@ -1,48 +1,73 @@
 # SAP FICO Academy AI
 
-A personal, beginner-first learning web app for SAP S/4HANA Finance (FI) and Controlling (CO), with English and Telugu explanations.
+A personal, bilingual (English + Telugu) learning workspace for SAP Financial Accounting (FI), Controlling (CO), and SAP S/4HANA.
 
-## Current status
+> **Project status:** Phase 1 foundation is merged to `main`. The Phase 2 initial learning core is under development on `phase-2-learning-core`.
 
-- Phase 0: planning and architecture completed.
-- Phase 1: React + TypeScript + Vite foundation merged to `main`.
-- Phase 2: bilingual accounting and SAP foundation lessons are under development on `phase-2-learning-core`.
+## What is available in the current Phase 2 branch
 
-The current Phase 2 branch contains 11 authored lessons, a course library, lesson reader, quizzes, bookmarks, personal notes, browser-local progress and lesson search. Advanced SAP FI/CO, configuration, AI, YouTube and career features are still planned.
+- Six original beginner accounting lessons with English and Telugu explanations.
+- Lesson reader, learning path and practice quizzes.
+- Worked examples, practical exercises and answer explanations.
+- Local lesson completion, bookmarks, personal notes and quiz score tracking.
+- Dashboard progress and lesson search.
+- No account or API key is required for these learning features.
+
+## Beginner-first learning approach
+
+No SAP or accounting knowledge is assumed. The course starts with accounting meaning, the accounting equation, account groups, debit/credit, journals, ledgers and financial statements before moving into SAP-specific configuration and processes.
+
+Each lesson is designed to include:
+1. Learning objectives and prerequisites
+2. Plain-English explanation and Telugu explanation
+3. Business example and worked accounting entries where relevant
+4. SAP process/configuration context and edition applicability
+5. Relevant tables, Fiori apps and transaction codes with release caveats when covered
+6. Integration, common errors and troubleshooting
+7. Practical exercise, quiz and revision notes
+8. Further-reading links and a visible content status
+
+## Technology
+
+- React + TypeScript + Vite
+- React Router
+- Tailwind CSS and custom accessible responsive UI
+- Browser localStorage for initial local learning records
+- GitHub Actions for type-check, lint and production build
+
+Cloud sync, authentication, AI tutor, YouTube integration and career tools are future phases. Local progress is currently specific to this browser/device; clearing site data can remove it.
+
+## Project documents
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Implementation plan](docs/IMPLEMENTATION_PLAN.md)
+- [Curriculum map](docs/CURRICULUM_MAP.md)
+- [Database schema](docs/DATABASE_SCHEMA.md)
+- [Security model](docs/SECURITY.md)
+- [Free-tier limitations](docs/FREE_TIER_LIMITATIONS.md)
+- [Phase status](docs/PHASE_STATUS.md)
+
+## Development principles
+
+- Build one phase at a time; audit before modifying.
+- Keep `main` stable. Implement later phases on feature branches and merge only after tests pass and review is complete.
+- Never commit API keys, tokens, passwords, service-role keys, or private user data.
+- Never invent SAP transaction codes, table fields, interview facts, course completion, job applications, or test results.
+- Label edition/release differences and content verification status.
+- Do not copy proprietary SAP Learning content or YouTube videos. Write original explanations and link/embed legitimate sources.
+- Clearly disclose limits of free plans; free AI is not unlimited or guaranteed.
 
 ## Run locally
-
-Requirements: Node.js 22 or newer and npm.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite.
-
-## Validation
+Validation commands:
 
 ```bash
 npm run typecheck
 npm run lint
 npm run build
 ```
-
-GitHub Actions runs these checks for pushes to `main` and `phase-1-foundation`, and pull requests targeting `main`. The Phase 2 branch is validated through its pull request checks.
-
-## Learning data and privacy
-
-- Lesson content is bundled with the application; no account is required.
-- Language preference, lesson completion, bookmarks, notes and quiz scores are stored in this browser's local storage.
-- Clearing browser site data will remove this local learning state. It does not sync across devices.
-- Do not store passwords, API secrets or sensitive personal information in lesson notes.
-- No AI API key is required for the current learning modules.
-
-## Content accuracy
-
-Accounting examples are simplified for learning. SAP product behaviour, configuration activities, apps and postings can vary by edition, release, localisation and configuration. Confirm implementation details in the SAP Help Portal for the exact system in use. The app is a learning companion, not a connected SAP tenant or a source of legal/tax advice.
-
-## Roadmap
-
-See [Implementation Plan](docs/IMPLEMENTATION_PLAN.md), [Curriculum Map](docs/CURRICULUM_MAP.md), [Architecture](docs/ARCHITECTURE.md) and [Phase Status](docs/PHASE_STATUS.md).
