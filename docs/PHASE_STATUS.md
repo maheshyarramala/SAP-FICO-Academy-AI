@@ -27,7 +27,7 @@ Last updated: 2026-12-08
 
 ## Phase 3 — SAP Financial Accounting (FI)
 
-**Status: Implemented directly on `main`; automated validation pending.**
+**Status: Implemented directly on `main`; automated validation passed. Manual browser review remains outstanding.**
 
 ### Nine authored bilingual FI lessons
 
@@ -68,9 +68,9 @@ Last updated: 2026-12-08
 
 ### Validation gate
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Production build.
+- [x] TypeScript type-check — passed in GitHub Actions run `48068223403`.
+- [x] ESLint — passed in GitHub Actions run `48068223403`.
+- [x] Production build — passed in GitHub Actions run `48068223403`.
 - [ ] Manual smoke test of all 20 lessons, language toggle, quizzes, progress, bookmarks and notes.
 - [ ] Review GST/TDS disclaimers, accounting examples and SAP edition/release terminology.
 
