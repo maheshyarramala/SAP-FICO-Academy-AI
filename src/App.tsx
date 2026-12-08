@@ -10,6 +10,7 @@ import ScenarioLab from './ScenarioLab'
 import AITutor from './AITutor'
 import YouTubeAcademy from './YouTubeAcademy'
 import InterviewPrep from './InterviewPrep'
+import CareerCenter from './CareerCenter'
 
 type Language = 'en' | 'te'
 type LearningState = { completed: string[]; bookmarks: string[]; notes: Record<string, string>; quizScores: Record<string, number> }
@@ -92,6 +93,7 @@ function AppShell() {
           <Route path="/ai-tutor" element={<AITutor language={language} />} />
           <Route path="/videos" element={<YouTubeAcademy language={language} />} />
           <Route path="/interviews" element={<InterviewPrep language={language} />} />
+          <Route path="/career" element={<CareerCenter language={language} />} />
           <Route path="/notes" element={<NotesPage language={language} learning={learning} />} />
           <Route path="*" element={<ComingSoon title={pageTitle} />} />
         </Routes></div>
