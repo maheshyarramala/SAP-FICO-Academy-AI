@@ -86,7 +86,7 @@ function AppShell() {
         <div className="page-content"><Routes>
           <Route path="/" element={<Dashboard language={language} learning={learning} />} />
           <Route path="/learning-path" element={<LearningPath learning={learning} />} />
-          <Route path="/courses" element={<LearningPath language={language} learning={learning} />} />
+          <Route path="/courses" element={<LearningPath learning={learning} />} />
           <Route path="/lesson/:lessonId" element={<LessonPage learning={learning} toggleBookmark={toggleBookmark} completeLesson={completeLesson} saveNote={saveNote} saveScore={saveScore} />} />
           <Route path="/practice" element={<PracticePage learning={learning} />} />
           <Route path="/scenario-lab" element={<ScenarioLab language={language} />} />
