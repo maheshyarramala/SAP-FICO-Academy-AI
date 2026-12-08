@@ -95,9 +95,16 @@
 - [ ] Consider scheduled reminders and formatted DOCX/PDF export only after separate requirements and privacy review.
 
 ## Phase 12 — QA, security and deployment
-- Unit, integration, browser E2E, accessibility and responsive checks.
-- Security review, secret scan, backup/restore, offline tests, free-host deployment guide.
-- Merge only when checks pass and no unresolved critical issue remains.
+- [x] Add guarded local browser storage access for learning, scenario, YouTube, interview and career data.
+- [x] Validate user-entered Career Center job URLs before opening external links.
+- [x] Add static-host SPA route fallback and baseline security headers for Cloudflare Pages/Netlify.
+- [x] Add Cloudflare Pages/Netlify deployment instructions, optional Worker setup notes and a manual release checklist.
+- [x] Add static release checks to GitHub Actions for core routes, environment-secret guardrails and required deployment files.
+- [ ] Pass the full current CI run: type-check, ESLint, static release checks and production build.
+- [ ] Perform manual browser, mobile, accessibility, persistence, export and deployed-header checks.
+- [ ] Commit a reproducible package lockfile and review dependency advisories before formal production release.
+- [ ] Deploy only after owner configures hosting, domain/DNS and any optional Worker services.
+- [ ] Complete expert SAP content and Telugu review.
 
 ## Release gate for every phase
 
