@@ -79,8 +79,12 @@
 - [ ] Run CI and real API, embed, mobile, accessibility and persistence tests.
 
 ## Phase 10 — Interview preparation
-- Topic/level-based question bank, mock interviews, answer feedback, scoring and revision plans.
-- No fabricated question-bank counts; content targets are tracked as authored/verified inventory.
+- [x] Add an initial authored interview question bank across Beginner, Intermediate and Advanced levels and seven SAP FICO domains.
+- [x] Add topic/level filters, practice and mock interview sessions, written answers, suggested answers and follow-up questions.
+- [x] Add transparent keyword-coverage feedback, attempt history and weak-topic revision suggestions.
+- [x] Add English/Telugu prompts and local browser persistence; no external AI service required.
+- [ ] Expand and expert-review the question bank toward the planned inventory; validate all answers against current SAP Help/release guidance.
+- [ ] Pass TypeScript, ESLint and production build; complete manual desktop/mobile and bilingual review.
 
 ## Phase 11 — Career Center
 - Job tracker, reminders, follow-ups, JD skill-gap analysis and resume builder.
