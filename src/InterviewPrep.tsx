@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight, Award, BookOpenCheck, CheckCircle2, CircleHelp, RotateCcw, Target, Trophy } from 'lucide-react'
+import { readLocalValue, writeLocalValue, removeLocalValue } from './storage'
 
 type Language = 'en' | 'te'
 type Level = 'Beginner' | 'Intermediate' | 'Advanced'
@@ -37,7 +38,7 @@ const domains: string[] = ['All','Accounting','SAP FI','SAP CO','Configuration',
 
 function readAttempts(): Attempt[] {
   try {
-    const value = JSON.parse(localStorage.getItem(STORE) || '[]') as Attempt[]
+    const value = JSON.parse(readLocalValue(STORE) || '[]') as Attempt[]
     return Array.isArray(value) ? value.filter((item) => item && typeof item.questionId === 'string' && Number.isFinite(item.score)) : []
   } catch { return [] }
 }
@@ -87,7 +88,7 @@ export default function InterviewPrep({ language }: { language: Language }) {
     setFeedback(next)
     const updated=[...attempts,{questionId:current.id,score:result.score,matched:result.matched,total:result.total,at:new Date().toISOString()}]
     setAttempts(updated)
-    localStorage.setItem(STORE,JSON.stringify(updated))
+    writeLocalValue(STORE,JSON.stringify(updated))
   }
   const nextQuestion = () => { if (index+1>=queue.length) { setActive(false); return } setIndex(index+1); setAnswer(''); setFeedback(null); setShowModel(false); setShowFollowUp(false) }
   const stop = () => { setActive(false); setQueue([]); setIndex(0); setAnswer(''); setFeedback(null) }
@@ -138,6 +139,6 @@ export default function InterviewPrep({ language }: { language: Language }) {
     </section> : <div className="interview-empty"><strong>Session complete</strong><button className="primary-button" onClick={stop}>Back to practice setup</button></div>}
 
     <div className="interview-disclaimer"><CircleHelp size={17}/><p><strong>How scoring works:</strong> Scores are based on whether English key terms from each question's rubric appear in your written answer. Telugu-only prose or equivalent wording may be under-counted, so retain key SAP/accounting terms in English. It does not understand meaning or grammar and does not call an AI service. Treat the score as a revision hint, not a hiring assessment. SAP behaviour and configuration can vary by edition, release and customer setup.</p></div>
-    <div className="interview-bottom-actions"><button className="outline-button" onClick={()=>{if(window.confirm('Clear all interview practice history from this browser?')){setAttempts([]);localStorage.removeItem(STORE)}}}><RotateCcw size={14}/> Clear practice history</button></div>
+    <div className="interview-bottom-actions"><button className="outline-button" onClick={()=>{if(window.confirm('Clear all interview practice history from this browser?')){setAttempts([]);removeLocalValue(STORE)}}}><RotateCcw size={14}/> Clear practice history</button></div>
   </div>
 }
