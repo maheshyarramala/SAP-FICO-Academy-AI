@@ -12,6 +12,7 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - Phase 5: SAP Configuration Academy implemented directly on `main`; automated checks passed. Manual review remains outstanding.
 - Phase 6: End-to-End Business Processes implemented directly on `main`; TypeScript, ESLint and production build passed. Manual review remains outstanding.
 - Phase 7: Practical Scenario Lab implemented directly on `main`; TypeScript, ESLint and production build passed. Manual review remains outstanding.
+- Phase 8: AI Tutor UI, lesson retrieval and server-side Gemini Worker adapter implemented on `main`; live activation requires Cloudflare/Gemini configuration and validation.
 
 ## Available learning content
 
@@ -35,6 +36,7 @@ Lessons include objectives, English/Telugu explanations, examples, exercises, qu
 - Bookmarks and personal notes.
 - Quiz attempts and saved best scores.
 - Practical Scenario Lab with six interactive business cases, answer feedback and locally saved best scores.
+- AI Tutor interface with English/Telugu modes, six tutoring styles and relevant lesson retrieval; live answers require a separately deployed secure backend.
 - Local browser persistence; no login or AI API key required.
 
 ## Technology and local setup
@@ -74,4 +76,4 @@ The app is a learning companion, not a connected SAP tenant or a source of live 
 
 ## Roadmap
 
-See [Implementation Plan](docs/IMPLEMENTATION_PLAN.md), [Curriculum Map](docs/CURRICULUM_MAP.md), [Architecture](docs/ARCHITECTURE.md), [Security](docs/SECURITY.md) and [Phase Status](docs/PHASE_STATUS.md).
+See [AI Tutor Deployment Guide](docs/AI_TUTOR_DEPLOYMENT.md), [Implementation Plan](docs/IMPLEMENTATION_PLAN.md), [Curriculum Map](docs/CURRICULUM_MAP.md), [Architecture](docs/ARCHITECTURE.md), [Security](docs/SECURITY.md) and [Phase Status](docs/PHASE_STATUS.md).
