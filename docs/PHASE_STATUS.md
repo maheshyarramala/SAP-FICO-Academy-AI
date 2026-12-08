@@ -122,9 +122,61 @@ Last updated: 2026-12-08
 - [ ] Smoke test all 31 lessons, module navigation, bilingual toggle, quizzes, progress, bookmarks and notes.
 - [ ] Review CO calculations, accounting terminology, SAP edition/release caveats and source accuracy.
 
+## Phase 5 — SAP Configuration Academy
+
+**Status: Implemented directly on `main`; automated validation pending. Manual browser, hands-on SAP tenant, technical-source and Telugu terminology review remain outstanding.**
+
+### Thirteen bilingual configuration lessons
+
+**On-Premise / Private Cloud track — 6 lessons**
+1. IMG, SPRO and the configuration lifecycle.
+2. Enterprise Structure: company, company code and assignments.
+3. FI foundations: chart of accounts, fiscal year, posting periods and document controls.
+4. AP/AR subledger, reconciliation and payment controls.
+5. Asset Accounting, banks and India localisation.
+6. CO configuration: controlling area, cost centres, activity types and allocations.
+
+**Public Cloud track — 4 lessons**
+7. CBC, Project Experience and implementation workspaces.
+8. Scope selection, country settings and organisational structure.
+9. Finance configuration activities, roles and business configuration.
+10. Configuration transports, extensibility and release-safe design.
+
+**Cross-edition consultant skills — 3 lessons**
+11. Fit-to-standard workshops, requirements and gap analysis.
+12. FI/CO configuration blueprint, dependencies and integration.
+13. Configuration testing, transports, cutover and production support.
+
+### Learning content and integration
+
+- English and Telugu objectives, explanations, examples, exercises and key takeaways.
+- Two-question bilingual quizzes per lesson with answer explanations.
+- Edition labels, release caveats and official SAP Help / SAP Learning further reading.
+- Added as a sixth module in the shared course catalogue and learning path.
+- Lessons participate in existing search, bookmarks, notes, quizzes and local progress tracking.
+- Total catalogue: **44 lessons across six modules** — 6 Accounting, 5 SAP Foundations, 9 FI, 9 CO, 2 Advanced S/4HANA and 13 Configuration Academy.
+
+### Important limitations
+
+- All Phase 5 content is draft educational material, not a verified step-by-step configuration runbook.
+- The app does not connect to SAP, execute SPRO/CBC activities, save configuration, create transports or post transactions.
+- IMG paths, transaction codes, activity IDs and exact settings are intentionally not invented; they must be checked in the target release and tenant.
+- Public Cloud activities, roles, transport capabilities and CBC flow vary by release, country and 2-system/3-system landscape.
+- India GST/TDS and statutory requirements require current specialist validation; no tax rates or legal advice are supplied.
+- Manual browser, mobile, accessibility, source-accuracy and Telugu terminology review remains outstanding. No hands-on SAP tenant validation has been performed.
+
+### Validation gate
+
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Production build.
+- [ ] Smoke-test all 44 lessons, module navigation, language toggle, quizzes, progress, bookmarks and notes.
+- [ ] Review configuration terminology, edition/release caveats and cited SAP sources.
+- [ ] Hands-on exercises require an authorised SAP training tenant; none is connected to this app.
+
 ## Next phases
 
 - Phase 4: Controlling (CO) and additional S/4HANA advanced concepts.
-- Phase 5: Edition-specific Configuration Academy.
+- Phase 5: Edition-specific Configuration Academy — implemented; validation and manual review pending.
 - Later phases: End-to-end scenarios, AI Tutor, YouTube Academy, interview preparation, Career Center and production QA.
 
