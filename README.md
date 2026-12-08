@@ -8,7 +8,7 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - Phase 1: React + TypeScript + Vite foundation merged to `main`.
 - Phase 2: Accounting and SAP & ERP Foundations merged to `main`.
 - Phase 3: SAP Financial Accounting (FI) content implemented directly on `main`; automated checks passed. Manual browser and content review remain outstanding.
-- Phase 4: SAP Controlling (CO) and advanced S/4HANA content implemented directly on `main`; automated validation is running.
+- Phase 4: SAP Controlling (CO) and advanced S/4HANA content implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions. Manual browser and content review remain outstanding.
 
 ## Available learning content
 
