@@ -254,3 +254,34 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 - [x] ESLint — passed in GitHub Actions run `48073613659`.
 - [x] Production build — passed in GitHub Actions run `48073613659`.
 - [ ] Manually test all six cases, answer feedback, scoring, restart, persistence and English/Telugu display on desktop and mobile.
+
+
+## Phase 8 — AI Tutor
+
+**Status: Frontend and server-side provider adapter implemented directly on `main`. Live AI activation requires external Cloudflare/Gemini setup; deployment and end-to-end tests remain pending.**
+
+### Implemented
+
+- Added an AI Tutor page connected to the existing Grow navigation.
+- English and Telugu modes with six learning styles: simple explanation, detailed explanation, journal entries, configuration guidance, troubleshooting and interview preparation.
+- Local curriculum retrieval selects up to four relevant lessons from the 54-lesson catalogue and supplies concise lesson context to the tutor request.
+- Displays related Academy lesson links with each response; chat state is held in component memory only and is not persisted to localStorage.
+- Added a server-side Cloudflare Worker Gemini adapter. Provider credentials are read from a Worker secret, never from React/Vite code.
+- Worker includes exact-origin CORS checks, JSON/body/question limits, a required per-IP rate-limiter binding, configurable model and safe-response instructions against invented SAP transaction codes, Fiori IDs, IMG paths and release-specific claims.
+- Added `docs/AI_TUTOR_DEPLOYMENT.md` with setup, deployment, privacy and validation steps; `.env.example` contains only the public endpoint variable.
+
+### Important setup and limitations
+
+- The Worker is source code only; it has not been deployed. No Gemini API key has been supplied or committed.
+- Live AI requests remain disabled until a Cloudflare Worker, Gemini server-side secret, rate-limiter binding and frontend `VITE_AI_TUTOR_ENDPOINT` are configured.
+- The Worker sends the user's question, up to four relevant lesson excerpts and a short recent chat history to Google Gemini. Do not submit sensitive or confidential information.
+- Rate limiting is per IP, not user authentication. Provider quotas and costs depend on Google's current terms; no unlimited/free usage is promised.
+- The tutor is not connected to SAP and cannot inspect or post to a live tenant. It must label draft curriculum and uncertainty; official SAP Help remains authoritative.
+
+### Validation gate
+
+- [ ] TypeScript type-check, ESLint and production build after Phase 8 commits.
+- [ ] Deploy and configure Cloudflare Worker, Gemini secret, exact allowed origin and rate limiter.
+- [ ] Test English/Telugu, all six modes, retrieval, source links, CORS, size limits, rate limiting and provider errors.
+- [ ] Verify API key is absent from client bundle, source maps, browser storage and Git history.
+- [ ] Review answer quality against official SAP Help and release-specific sources.
