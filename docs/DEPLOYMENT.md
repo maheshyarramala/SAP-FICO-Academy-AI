@@ -85,7 +85,7 @@ These checks are automated source/build checks. They do not replace manual brows
 - [ ] Check browser console, network failures, keyboard navigation, visible focus, labels and contrast.
 - [ ] Verify the deployed security headers using browser developer tools or a trusted header checker.
 - [ ] Review dependency advisories and create/commit a reproducible package lockfile before a formal production release.
-- [ ] Verify lesson references, SAP release caveats, Telugu translations and all statutory/tax content with qualified reviewers.
+- [ ] Verify lesson references, SAP release caveats, English lesson content and all statutory/tax content with qualified reviewers.
 
 ## Known product scope gaps
 
