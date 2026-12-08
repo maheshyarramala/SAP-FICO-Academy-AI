@@ -14,6 +14,7 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - Phase 7: Practical Scenario Lab implemented directly on `main`; TypeScript, ESLint and production build passed. Manual review remains outstanding.
 - Phase 8: AI Tutor UI and server-side Gemini Worker adapter implemented on `main`; frontend TypeScript, ESLint and production build passed in GitHub Actions run `48075106684`. Live activation still requires Cloudflare/Gemini configuration and end-to-end validation.
 - Phase 9: YouTube Academy UI, topic tracks, local saved/watched/notes and server-side YouTube Data API Worker implemented on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48076374539`. API-powered search requires Cloudflare/Google API configuration and end-to-end validation.
+- Phase 10: Interview Preparation Academy implemented on `main` with an initial 18-question bank, three levels, seven domains, practice/mock sessions, written answers, keyword-coverage feedback and local progress. Automated checks and manual review are pending.
 
 ## Available learning content
 
@@ -39,6 +40,7 @@ Lessons include objectives, English/Telugu explanations, examples, exercises, qu
 - Practical Scenario Lab with six interactive business cases, answer feedback and locally saved best scores.
 - AI Tutor interface with English/Telugu modes, six tutoring styles and relevant lesson retrieval; live answers require a separately deployed secure backend.
 - YouTube Academy with topic discovery, curated learning tracks, video/playlist search, embedded playback, saved items, watched status and personal notes. API search requires a separately deployed secure backend; direct YouTube search remains available.
+- Interview Preparation Academy with 18 initial authored questions, three difficulty levels, seven domains, practice/mock sessions, suggested answers, follow-up questions, keyword-coverage feedback and local attempt history. Scoring is not AI or semantic assessment; see Phase Status for limitations.
 - Core lessons and local progress work without login or an AI key. The optional AI Tutor requires a separately configured server-side Gemini key and Cloudflare Worker.
 
 ## Technology and local setup
