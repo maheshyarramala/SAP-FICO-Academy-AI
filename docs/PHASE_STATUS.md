@@ -426,7 +426,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ## Source-based content expansion — Configuring SAP S/4HANA Finance
 
-**Status: 13 original English learning lessons added directly to `main`; automated validation pending. Content status is `review-needed`, not SAP-verified.**
+**Status: 14 original English learning lessons added directly to `main`; automated validation pending. Content status is `review-needed`, not SAP-verified.**
 
 ### Source used
 
