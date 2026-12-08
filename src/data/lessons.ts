@@ -1,6 +1,7 @@
 import { sapFoundationLessons } from './sap-foundations'
 import { fiLessons } from './fi-lessons'
 import { coLessons } from './co-lessons'
+import { configurationLessons } from './configuration-lessons'
 
 export type LessonSection = { heading: string; english: string[]; telugu: string[] }
 export type QuizQuestion = { question: string; questionTe: string; options: string[]; optionsTe: string[]; answer: number; explanation: string; explanationTe: string }
@@ -149,7 +150,7 @@ const accountingLessons: Lesson[] = [
 }
 ]
 
-export const lessons: Lesson[] = [...accountingLessons, ...sapFoundationLessons, ...fiLessons, ...coLessons]
+export const lessons: Lesson[] = [...accountingLessons, ...sapFoundationLessons, ...fiLessons, ...coLessons, ...configurationLessons]
 
 export const lessonModules = [
  {id:'accounting',title:'Accounting Fundamentals',titleTe:'అకౌంటింగ్ ప్రాథమికాలు',description:'Build the accounting knowledge needed before touching SAP.',descriptionTe:'SAP నేర్చుకునే ముందు అవసరమైన అకౌంటింగ్ పరిజ్ఞానాన్ని నిర్మించుకోండి.'},
@@ -157,4 +158,5 @@ export const lessonModules = [
  {id:'fi',title:'SAP Financial Accounting (FI)',titleTe:'SAP ఫైనాన్షియల్ అకౌంటింగ్ (FI)',description:'Learn GL, AP, AR, Asset Accounting, Bank Accounting, India tax concepts and financial closing.',descriptionTe:'GL, AP, AR, Asset Accounting, Bank Accounting, India Tax Concepts మరియు Financial Closing నేర్చుకోండి.'},
  {id:'co',title:'SAP Controlling (CO)',titleTe:'SAP Controlling (CO)',description:'Learn cost centres, allocations, internal orders, profit centres, product costing and Margin Analysis.',descriptionTe:'Cost Centres, Allocations, Internal Orders, Profit Centres, Product Costing మరియు Margin Analysis నేర్చుకోండి.'},
  {id:'s4-advanced',title:'S/4HANA Advanced Finance',titleTe:'S/4HANA Advanced Finance',description:'Explore Material Ledger, actual costing and embedded analytics.',descriptionTe:'Material Ledger, Actual Costing మరియు Embedded Analytics గురించి తెలుసుకోండి.'},
+ {id:'configuration',title:'SAP Configuration Academy',titleTe:'SAP Configuration Academy',description:'Learn IMG/SPRO for On-Premise and Private Cloud, and CBC configuration for Public Cloud, plus fit-to-standard, testing and transports.',descriptionTe:'On-Premise/Private Cloud కోసం IMG/SPRO, Public Cloud కోసం CBC configuration, Fit-to-Standard, Testing, Transports నేర్చుకోండి.'},
 ]
