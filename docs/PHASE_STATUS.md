@@ -376,3 +376,47 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 - [x] TypeScript type-check, ESLint and production build — passed in GitHub Actions run `48081042435`.
 - [ ] Manual desktop/mobile, CRUD, CSV export, JD matching and resume export smoke tests.
 - [ ] Verify local persistence after refresh and clear-data behaviour.
+
+## Phase 12 — Final QA, Security & Deployment
+
+**Status: Core release-hardening changes implemented directly on `main`; automated validation is running. This is not a production sign-off.**
+
+### Implemented
+
+- Added guarded browser-storage helpers (`src/storage.ts`) and migrated learning progress, scenario scores, YouTube saves/notes, interview attempts and Career Center records to use them. Storage access failures no longer crash those read/write paths; persistence can still be unavailable when browser storage is blocked or full.
+- Validated Career Center job-posting URLs before showing the external-open action; only HTTP/HTTPS URLs are opened.
+- Added static-host SPA route fallback (`public/_redirects`) so nested routes can resolve to the React app on Cloudflare Pages and Netlify.
+- Added baseline static-host security headers (`public/_headers`): CSP, nosniff, referrer policy, frame restriction and restrictive permissions policy; hashed assets receive long cache headers and `index.html` is revalidated.
+- Added `docs/DEPLOYMENT.md` with Cloudflare Pages/Netlify setup, optional Worker configuration, security-header notes, privacy scope and manual go-live checklist.
+- Added a static release-check script (`npm run check:release`) and wired it into GitHub Actions before the production build.
+- Confirmed `.env` and `.env.*` are ignored while `.env.example` remains allowed; the example contains public endpoint placeholders only, not provider API keys.
+
+### Important audit findings / remaining release blockers
+
+- The static checks, type-check, lint and build are not browser E2E or accessibility tests. Manual desktop/mobile, keyboard, screen-reader, Telugu overflow and deployed-route checks remain outstanding.
+- The app still has planned-page fallbacks for Study Planner (`/planner`), Progress Analytics (`/analytics`), Reference Library (`/reference`) and Settings (`/settings`). These must not be advertised as completed features.
+- AI Tutor and YouTube Data API Workers are source-only until separately deployed and configured. Core lessons do not require them.
+- No authentication, cloud sync, cross-device backup, central restore or live SAP tenant connection is included.
+- No package lockfile is currently committed. A reproducible dependency lock and dependency-advisory review are required before formal production release.
+- CSP `connect-src` currently allows HTTPS because optional Worker hosts are selected at deployment time. Tighten this directive to the exact deployed origins before public production launch.
+- No live deployment has been performed by this phase. Hosting account, domain, DNS and provider configuration remain the owner's actions.
+- Lesson source accuracy, SAP release caveats, Telugu translation quality and statutory/tax content still require human subject-matter review.
+
+### Automated checks
+
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Static release checks.
+- [ ] Production build.
+- [ ] Review the final GitHub Actions run and fix any failures.
+
+### Manual release checklist
+
+- [ ] Desktop and mobile route/navigation checks, including direct URL refresh.
+- [ ] EN/TE switching, text overflow, keyboard navigation and visible focus.
+- [ ] Lesson completion, bookmark, note, quiz and local-storage persistence.
+- [ ] Scenario, YouTube, interview and Career Center workflows/exports.
+- [ ] Deployed CSP/security headers and browser console/network review.
+- [ ] If Workers are enabled: origin rejection, rate limits, provider quota and failure-path tests.
+- [ ] Dependency advisory review and lockfile.
+- [ ] SAP technical content and bilingual review.
