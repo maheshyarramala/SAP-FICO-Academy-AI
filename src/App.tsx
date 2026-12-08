@@ -8,6 +8,7 @@ import { navigationGroups } from './data/navigation'
 import { lessons, lessonModules, type Lesson } from './data/lessons'
 import ScenarioLab from './ScenarioLab'
 import AITutor from './AITutor'
+import YouTubeAcademy from './YouTubeAcademy'
 
 type Language = 'en' | 'te'
 type LearningState = { completed: string[]; bookmarks: string[]; notes: Record<string, string>; quizScores: Record<string, number> }
@@ -88,6 +89,7 @@ function AppShell() {
           <Route path="/practice" element={<PracticePage language={language} learning={learning} />} />
           <Route path="/scenario-lab" element={<ScenarioLab language={language} />} />
           <Route path="/ai-tutor" element={<AITutor language={language} />} />
+          <Route path="/videos" element={<YouTubeAcademy language={language} />} />
           <Route path="/notes" element={<NotesPage language={language} learning={learning} />} />
           <Route path="*" element={<ComingSoon title={pageTitle} />} />
         </Routes></div>
