@@ -87,8 +87,12 @@
 - [ ] Pass TypeScript, ESLint and production build; complete manual desktop/mobile and bilingual review.
 
 ## Phase 11 — Career Center
-- Job tracker, reminders, follow-ups, JD skill-gap analysis and resume builder.
-- CSV export; no scraping or automatic applications; never invent candidate experience.
+- [x] Add local job application tracker with edit/delete, stage filters, notes, follow-up dates and CSV export.
+- [x] Add job-description text matching against a starter SAP FICO skill catalogue with learner self-assessment.
+- [x] Add user-entered resume draft builder and plain-text export; no fabricated candidate history.
+- [x] Persist career data locally; no job scraping, automatic applications, cloud sync or AI dependency.
+- [ ] Pass TypeScript, ESLint and production build; complete manual CRUD, export, responsive and persistence tests.
+- [ ] Consider scheduled reminders and formatted DOCX/PDF export only after separate requirements and privacy review.
 
 ## Phase 12 — QA, security and deployment
 - Unit, integration, browser E2E, accessibility and responsive checks.
