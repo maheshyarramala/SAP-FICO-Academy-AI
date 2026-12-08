@@ -350,7 +350,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ## Phase 11 — Career Center
 
-**Status: Implemented directly on `main`; automated validation pending.** Career Center is connected to the existing navigation route `/career`.
+**Status: Implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48081042435`.** Career Center is connected to the existing navigation route `/career`.
 
 ### Current release
 
@@ -373,8 +373,6 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ### Validation gate
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Production build.
+- [x] TypeScript type-check, ESLint and production build — passed in GitHub Actions run `48081042435`.
 - [ ] Manual desktop/mobile, CRUD, CSV export, JD matching and resume export smoke tests.
 - [ ] Verify local persistence after refresh and clear-data behaviour.
