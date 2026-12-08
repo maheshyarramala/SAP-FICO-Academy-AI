@@ -1,33 +1,40 @@
 # SAP FICO Academy AI
 
-A personal, beginner-first learning web app for SAP S/4HANA Finance (FI) and Controlling (CO), with English and Telugu explanations.
+A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learning web app with English and Telugu explanations.
 
-> **Project status:** Phase 1 foundation is merged to `main`. Phase 2 learning core is under development on `phase-2-learning-core`.
+## Current status
 
-## Available in the Phase 2 branch
+- Phase 0: architecture and curriculum baseline complete.
+- Phase 1: React + TypeScript + Vite foundation merged to `main`.
+- Phase 2: Accounting and SAP & ERP Foundations merged to `main`.
+- Phase 3: SAP Financial Accounting (FI) content implemented directly on `main`; CI and review are in progress.
 
-- 6 original beginner Accounting Fundamentals lessons.
-- 5 original SAP & ERP Foundations lessons.
-- English and Telugu explanations, examples, key takeaways and practical exercises.
-- Quiz questions with answer explanations and saved best scores.
-- Learning path, lesson reader and searchable lesson catalogue.
-- Lesson completion tracking and dashboard progress.
-- Bookmarks, personal notes and a Notes & Bookmarks review page.
+## Available learning content
+
+**20 bilingual lessons across three modules:**
+
+- Accounting Fundamentals — 6 lessons.
+- SAP & ERP Foundations — 5 lessons.
+- SAP Financial Accounting (FI) — 9 lessons covering GL, AP, AR, Asset Accounting, Bank Accounting, India GST/TDS concepts, period-end/year-end close, ledgers/parallel accounting and document splitting.
+
+Lessons include objectives, English/Telugu explanations, examples, exercises, quizzes with explanations, key takeaways and further reading. SAP content is marked draft and includes edition/release caveats.
+
+## Learning features
+
+- Learning path and searchable lesson catalogue.
+- English/Telugu interface and lesson content.
+- Lesson completion and dashboard progress.
+- Bookmarks and personal notes.
+- Quiz attempts and saved best scores.
 - Local browser persistence; no login or AI API key required.
 
-## Beginner-first approach
-
-No accounting or SAP knowledge is assumed. The curriculum begins with accounting meaning, the accounting equation, debit/credit, journal entries, ledger and financial statements. It then introduces ERP, SAP S/4HANA editions, organisational structure, master data and FI integration.
-
-## Technology
+## Technology and local setup
 
 - React + TypeScript + Vite
 - React Router
 - Tailwind CSS and responsive custom UI
-- Browser localStorage for initial learning records
+- Browser localStorage for learning records
 - GitHub Actions for type-check, lint and production build
-
-## Run locally
 
 Requirements: Node.js 22 or newer and npm.
 
@@ -48,12 +55,14 @@ npm run build
 
 Lesson content is bundled with the app. Language preference, completion, bookmarks, notes and quiz scores are stored in this browser's local storage. Clearing browser site data can remove this information. It does not sync across devices yet. Do not store passwords, API secrets or sensitive information in lesson notes.
 
-## Content accuracy
+## Content accuracy and tax disclaimer
 
-Accounting examples are simplified for learning. SAP capabilities, configuration activities, apps and postings can vary by edition, release, localisation and configuration. Verify implementation details in SAP Help for the exact system in use. Current SAP lessons are marked draft and are not a substitute for release-specific documentation or a connected SAP tenant.
+Accounting examples are simplified for learning. SAP capabilities, configuration activities, apps, tables and postings can vary by edition, release, localisation and configuration. Verify implementation details in SAP Help for the exact system in use.
 
-## Roadmap and project controls
+India GST/TDS lessons use hypothetical figures to explain accounting concepts. They are not tax/legal advice and do not establish current tax rates, thresholds or applicability. Confirm live transactions with official government guidance and a qualified tax professional.
+
+The app is a learning companion, not a connected SAP tenant or a source of live postings.
+
+## Roadmap
 
 See [Implementation Plan](docs/IMPLEMENTATION_PLAN.md), [Curriculum Map](docs/CURRICULUM_MAP.md), [Architecture](docs/ARCHITECTURE.md), [Security](docs/SECURITY.md) and [Phase Status](docs/PHASE_STATUS.md).
-
-Later phases will add complete FI/CO, configuration training, practical scenarios, AI tutoring, YouTube resources, interview preparation and job tracking. These are not yet implemented.
