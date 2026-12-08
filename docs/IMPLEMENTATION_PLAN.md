@@ -70,8 +70,13 @@
 - [ ] Run CI and manual English/Telugu, security and response-quality tests.
 
 ## Phase 9 — YouTube Academy
-- API-backed metadata search, embedded playback, topic filters, curated playlists, notes and watch progress.
-- Quota-aware caching and direct-search fallback.
+- [x] Add responsive YouTube Academy page with topic discovery and six curated learning tracks.
+- [x] Add video and playlist search UI, YouTube privacy-enhanced embedded playback and direct YouTube search fallback.
+- [x] Add local saved-video library, watched state and per-video notes.
+- [x] Add server-side YouTube Data API Worker with API-key secret, exact-origin CORS, request validation, required per-IP rate limit, eight-result cap and six-hour query cache.
+- [x] Document API setup, quota, privacy and validation.
+- [ ] Deploy/configure YouTube API key, Worker rate limiter, allowed origin and frontend endpoint.
+- [ ] Run CI and real API, embed, mobile, accessibility and persistence tests.
 
 ## Phase 10 — Interview preparation
 - Topic/level-based question bank, mock interviews, answer feedback, scoring and revision plans.
