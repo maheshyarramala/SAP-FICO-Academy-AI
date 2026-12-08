@@ -17,7 +17,7 @@ Last updated: 2026-12-08
 
 ## Phase 2 — Accounting and SAP fundamentals
 
-**Status: Implemented on `phase-2-learning-core`; automated validation pending. Not merged.**
+**Status: Implemented on `phase-2-learning-core`; automated validation passed. Not merged.**
 
 ### Current authored content
 
@@ -47,11 +47,11 @@ Last updated: 2026-12-08
 
 ### Validation gate
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Production build.
-- [ ] Manual smoke test for navigation, language toggle, lesson content, quizzes, completion, bookmarks and notes.
-- [ ] Update this report with actual CI outcomes before merge.
+- [x] TypeScript type-check — passed in GitHub Actions run `48066092388`.
+- [x] ESLint — passed in GitHub Actions run `48066092388`.
+- [x] Production build — passed in GitHub Actions run `48066092388`.
+- [ ] Manual browser smoke test for navigation, language toggle, lesson content, quizzes, completion, bookmarks and notes (not performed in this environment).
+- [ ] Review lesson terminology and Telugu translation quality before merge.
 
 ## Next actions
 
