@@ -177,7 +177,7 @@ Last updated: 2026-12-08
 
 ## Phase 6 — End-to-End Business Processes
 
-**Status: Implemented directly on `main`; automated validation pending. Manual browser, source, Telugu terminology and hands-on SAP tenant review have not yet been performed.**
+**Status: Implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48073613659`. Manual browser, source, Telugu terminology and hands-on SAP tenant review have not yet been performed.**
 
 ### Ten bilingual process lessons
 
@@ -210,9 +210,9 @@ Last updated: 2026-12-08
 
 ### Validation gate
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Production build.
+- [x] TypeScript type-check — passed in GitHub Actions run `48073613659`.
+- [x] ESLint — passed in GitHub Actions run `48073613659`.
+- [x] Production build — passed in GitHub Actions run `48073613659`.
 - [ ] Smoke-test all 54 lessons, module navigation, language toggle, quizzes, progress, bookmarks and notes.
 - [ ] Review accounting examples, process variants, SAP edition/release caveats and Telugu terminology.
 - [ ] Hands-on validation in an authorised SAP training tenant; none is connected to this app.
@@ -221,14 +221,14 @@ Last updated: 2026-12-08
 
 - Phase 4: Controlling (CO) and additional S/4HANA advanced concepts — implemented.
 - Phase 5: Edition-specific Configuration Academy — implemented; manual review pending.
-- Phase 6: End-to-End Business Processes — implemented; automated validation and manual review pending.
+- Phase 6: End-to-End Business Processes — automated checks passed; manual review pending.
 - Later phases: Practical Scenario Lab, AI Tutor, YouTube Academy, interview preparation, Career Center and production QA.
 
 
 
 ## Phase 7 — Practical Scenario Lab
 
-**Status: Implemented directly on `main`; automated validation pending. Manual browser and bilingual review remain outstanding.**
+**Status: Implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48073613659`. Manual browser and bilingual review remain outstanding.**
 
 ### Interactive learning cases
 
@@ -250,7 +250,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ### Validation gate
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Production build.
+- [x] TypeScript type-check — passed in GitHub Actions run `48073613659`.
+- [x] ESLint — passed in GitHub Actions run `48073613659`.
+- [x] Production build — passed in GitHub Actions run `48073613659`.
 - [ ] Manually test all six cases, answer feedback, scoring, restart, persistence and English/Telugu display on desktop and mobile.
