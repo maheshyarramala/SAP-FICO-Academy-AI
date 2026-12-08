@@ -11,6 +11,7 @@ import AITutor from './AITutor'
 import YouTubeAcademy from './YouTubeAcademy'
 import InterviewPrep from './InterviewPrep'
 import CareerCenter from './CareerCenter'
+import { readLocalValue, writeLocalValue } from './storage'
 
 type Language = 'en' | 'te'
 type LearningState = { completed: string[]; bookmarks: string[]; notes: Record<string, string>; quizScores: Record<string, number> }
@@ -19,7 +20,7 @@ const emptyLearning: LearningState = { completed: [], bookmarks: [], notes: {}, 
 
 function readLearning(): LearningState {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY)
+    const raw = readLocalValue(STORAGE_KEY)
     if (!raw) return emptyLearning
     const parsed = JSON.parse(raw) as Partial<LearningState>
     return {
@@ -35,7 +36,7 @@ function AppShell() {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
   const [searchTerm, setSearchTerm] = useState('')
-  const [language, setLanguage] = useState<Language>(() => localStorage.getItem('sap-fico-language') === 'te' ? 'te' : 'en')
+  const [language, setLanguage] = useState<Language>(() => readLocalValue('sap-fico-language') === 'te' ? 'te' : 'en')
   const [learning, setLearning] = useState<LearningState>(readLearning)
   const location = useLocation()
   const navigate = useNavigate()
@@ -48,8 +49,8 @@ function AppShell() {
     return 'Dashboard'
   }, [location.pathname])
 
-  useEffect(() => { localStorage.setItem(STORAGE_KEY, JSON.stringify(learning)) }, [learning])
-  useEffect(() => { localStorage.setItem('sap-fico-language', language) }, [language])
+  useEffect(() => { writeLocalValue(STORAGE_KEY, JSON.stringify(learning)) }, [learning])
+  useEffect(() => { writeLocalValue('sap-fico-language', language) }, [language])
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); setSearchOpen((open) => !open) }
