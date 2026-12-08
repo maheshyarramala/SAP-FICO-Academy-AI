@@ -2,7 +2,7 @@ export interface Env {
   GEMINI_API_KEY: string
   GEMINI_MODEL?: string
   ALLOWED_ORIGIN: string
-  RATE_LIMITER: { limit: (options: { key: string }) => Promise<{ success: boolean }> }
+  RATE_LIMITER?: { limit: (options: { key: string }) => Promise<{ success: boolean }> }
 }
 type TutorRequest = { question?:unknown; language?:unknown; mode?:unknown; instructions?:unknown; history?:unknown; courseContext?:unknown }
 const json=(body:unknown,status=200,origin='')=>new Response(JSON.stringify(body),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','Access-Control-Allow-Origin':origin,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin'}})
@@ -17,10 +17,11 @@ export default {
   const ip=request.headers.get('CF-Connecting-IP')||'unknown'
   const limit=await env.RATE_LIMITER.limit({key:ip})
   if(!limit.success)return json({error:'Request limit reached. Please wait a minute and try again.'},429,origin)
-  const length=Number(request.headers.get('Content-Length')||0)
-  if(length>20000)return json({error:'Request is too large.'},413,origin)
+  if(!request.headers.get('Content-Type')?.includes('application/json'))return json({error:'Content-Type must be application/json.'},415,origin)
+  const raw=await request.text()
+  if(raw.length>20000)return json({error:'Request is too large.'},413,origin)
   let body:TutorRequest
-  try{body=await request.json() as TutorRequest}catch{return json({error:'Invalid JSON request.'},400,origin)}
+  try{body=JSON.parse(raw) as TutorRequest}catch{return json({error:'Invalid JSON request.'},400,origin)}
   if(typeof body.question!=='string'||!body.question.trim()||body.question.length>4000)return json({error:'Enter a question up to 4,000 characters.'},400,origin)
   const context=JSON.stringify(body.courseContext??[]).slice(0,12000)
   const history=JSON.stringify(body.history??[]).slice(0,8000)
