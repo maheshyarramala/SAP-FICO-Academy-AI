@@ -348,3 +348,33 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 - [ ] Manual desktop/mobile, English/Telugu and local persistence smoke test.
 - [ ] Functional review of question selection, mock session completion and scoring edge cases.
 
+## Phase 11 — Career Center
+
+**Status: Implemented directly on `main`; automated validation pending.** Career Center is connected to the existing navigation route `/career`.
+
+### Current release
+
+- Job application tracker: create, edit, delete, search and filter opportunities across Saved, Applied, Assessment, Interview, Offer and Rejected stages.
+- Job records include company, role, location, optional posting URL, applied date, follow-up date and notes.
+- Follow-up due count is calculated when the page is opened; no background reminders or push notifications are sent.
+- CSV export of job tracker records.
+- Job-description skill-gap helper: paste JD text and compare it against a fixed starter list of 26 SAP FICO/accounting skills; users self-mark skills they can confidently demonstrate.
+- Resume draft builder for contact details, headline, summary, skills, experience, education and projects/certifications; exports a plain-text draft.
+- Career records and resume fields persist in browser localStorage only. No account, cloud sync, job-board scraping, automatic application submission or external AI processing.
+
+### Limitations and user safeguards
+
+- JD analysis is literal text matching against a small fixed catalogue, not semantic or AI analysis. It may miss synonyms, context and skills outside the catalogue.
+- Skill confidence is self-assessed by the learner; it is not independently verified.
+- Resume content is entirely user-entered. The tool does not invent employers, dates, achievements, projects, qualifications or certifications.
+- Resume export is plain text, not a designed PDF/DOCX template.
+- Follow-up dates are displayed/calculated in the app; there are no scheduled notifications.
+- All information stays in the current browser profile and can be lost if site data is cleared. Do not enter passwords, government IDs or other sensitive personal data.
+
+### Validation gate
+
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Production build.
+- [ ] Manual desktop/mobile, CRUD, CSV export, JD matching and resume export smoke tests.
+- [ ] Verify local persistence after refresh and clear-data behaviour.
