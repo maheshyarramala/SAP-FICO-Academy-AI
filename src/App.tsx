@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, NavLink, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom'
 import {
-  ArrowLeft, ArrowRight, Bell, Bookmark, BookOpen, BookOpenCheck, Check,
+  ArrowLeft, ArrowRight, Bookmark, BookOpen, BookOpenCheck, Check,
   CheckCircle2, ChevronDown, Clock3, Command, GraduationCap, Languages,
   Menu, Play, Search, Sparkles, Target, X, CircleHelp, ListChecks,
 } from 'lucide-react'
