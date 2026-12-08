@@ -98,14 +98,30 @@ This is a syllabus map, not a claim that lessons are already written. Each topic
 - Extensibility and integration concepts; avoid unsupported claims about internals.
 
 ### 11. Configuration Academy
-- Enterprise structure and organizational assignments.
-- Global parameters, chart of accounts, fiscal year and posting periods.
-- Document control, field status, tolerances and posting controls.
-- G/L, AP, AR, AA, bank, tax and CO configuration dependencies.
-- On-Premise/Private Cloud: IMG/SPRO navigation and relevant activities.
-- Public Cloud: fit-to-standard, configuration activities/environment and supported configuration apps.
-- Test evidence, transport/change management differences and troubleshooting.
-- Exact configuration paths must be verified for the named release/edition.
+
+**On-Premise / Private Cloud**
+- IMG, SPRO, SAP Reference IMG, Customizing lifecycle and transport controls.
+- Enterprise structure: company, company code and organisational assignments.
+- FI foundations: chart of accounts, account groups, fiscal year, posting periods, document types, number ranges and field status.
+- AP/AR: Business Partner, reconciliation accounts, payment controls, dunning and account determination concepts.
+- Asset Accounting: asset classes, depreciation areas, account determination and lifecycle testing.
+- Bank accounting, house banks, payment formats and electronic bank statement controls.
+- India localisation awareness: GST, TDS/withholding and statutory integration; current tax/legal validation required.
+- CO: controlling area, cost centres, activity types, allocations and FI integration.
+
+**SAP S/4HANA Cloud Public Edition**
+- Central Business Configuration (CBC), project experience and implementation workspaces.
+- Scope items, country/region selection, core finance settings and organisational structure.
+- Configuration activities, activity identifiers, business roles/catalogs and Implementation Activities app.
+- Business configuration transports, 2-system/3-system landscape differences and release-aware verification.
+- Fit-to-standard, released configuration, supported extensibility and clean-core awareness.
+
+**Cross-edition consultant skills**
+- Requirements workshops, fit-to-standard, gap classification and decision logs.
+- FI/CO configuration blueprint, dependencies, integration matrix and ownership.
+- Unit, integration, regression and UAT testing; test evidence and defect triage.
+- Transport/change management, cutover, reconciliation, go-live and production support.
+- Exact configuration paths, activity IDs, apps and settings must be verified for the named release, country and edition.
 
 ### 12. End-to-end process integration
 - Procure-to-Pay (P2P).
