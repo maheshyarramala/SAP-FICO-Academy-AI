@@ -87,6 +87,7 @@ function AppShell() {
           <Route path="/courses" element={<LearningPath language={language} learning={learning} />} />
           <Route path="/lesson/:lessonId" element={<LessonPage language={language} learning={learning} toggleBookmark={toggleBookmark} completeLesson={completeLesson} saveNote={saveNote} saveScore={saveScore} />} />
           <Route path="/practice" element={<PracticePage language={language} learning={learning} />} />
+          <Route path="/notes" element={<NotesPage language={language} learning={learning} />} />
           <Route path="*" element={<ComingSoon title={pageTitle} />} />
         </Routes></div>
       </main>
