@@ -4,49 +4,55 @@ Last updated: 2026-12-08
 
 ## Phase 0 — Planning and architecture
 
-**Status: Documentation baseline committed to `main`.**
-
-Completed:
-- Repository identity, visibility, default branch and empty initial state verified.
-- Architecture proposal.
-- Implementation roadmap.
-- Beginner-to-advanced bilingual curriculum map.
-- Local-first data model and optional Supabase schema proposal.
-- Security and privacy requirements.
-- Free-tier assumptions and cost controls.
+**Status: Complete.** Architecture, curriculum, schema proposal, security, free-tier notes and roadmap are committed to `main`.
 
 ## Phase 1 — Foundation and premium UI
 
-**Status: Initial scaffold committed to `phase-1-foundation`; validation pending.**
+**Status: Merged to `main` and CI verified.**
 
-Implemented in this branch:
-- React + TypeScript + Vite project manifest and app entry.
-- Tailwind CSS v4 Vite integration and premium dark navy / electric-blue styling.
-- Responsive sidebar navigation and mobile navigation.
-- Academy dashboard with honest zero-progress states and planned module cards.
-- Route shells for Learning Path, Course Library, Practice, Scenario Lab, AI Tutor, YouTube Academy, Interview Prep, Career Center, Notes, Planner, Analytics, Reference and Settings.
-- Strict TypeScript configuration and ESLint setup.
-- GitHub Actions workflow for type-check, lint and production build.
+- React + TypeScript + Vite foundation.
+- Responsive premium navy/electric-blue layout and navigation.
+- GitHub Actions type-check, lint and production build passed on merged commit `0e02436fe54e4bac8ab92d998f5bf604cb8a7fa9`.
 
-Not yet implemented:
-- Real lesson content and lesson reader.
-- Local IndexedDB persistence and progress calculations.
-- Search indexing and functional language switching.
-- Supabase authentication/sync.
-- AI tutor, YouTube API integration, interview engine, job tracker CRUD.
-- Automated browser tests and deployment configuration.
+## Phase 2 — Accounting and SAP fundamentals
 
-## Validation status
+**Status: Implemented on `phase-2-learning-core`; validation pending.**
 
-- GitHub source files created on feature branch.
-- Build/type-check/lint have **not yet been executed in a local runtime**.
-- CI workflow has been added; its actual run result must be checked before declaring Phase 1 verified.
-- No pull request has been opened and no changes have been merged into `main`.
+Implemented:
+- 11 authored bilingual lessons: 6 Accounting Fundamentals and 5 SAP/ERP Foundations.
+- Lesson objectives, detailed explanations, Telugu translations, worked business examples, journal-entry illustrations where relevant, practice prompts, interview questions and knowledge checks.
+- Course library, course detail pages, sequential learning path and lesson reader.
+- English/Telugu display toggle persisted in the browser.
+- Lesson completion, bookmarks, notes and quiz best scores persisted in browser local storage.
+- Search across lesson titles, summaries and objectives.
+- Dashboard progress derived from saved lesson completion, not hard-coded.
+- Practice review and personal notes pages.
+- Edition/release caveats on SAP lessons; no unsupported universal configuration paths or T-code claims.
+
+Not implemented in this phase:
+- Supabase account/cloud sync or multi-device backup.
+- AI tutor / BYOK.
+- YouTube API search/player.
+- Complete FI, CO, India tax, configuration, end-to-end project or advanced S/4HANA content.
+- Automated browser E2E tests.
+
+## Content quality and verification
+
+- Accounting fundamentals use general accounting teaching material and clearly labelled simplified examples.
+- SAP lessons are foundational conceptual material. They do not claim to be a substitute for release-specific SAP Help.
+- SAP configuration, app availability and process postings must be verified against the exact edition, release and localisation.
+- Source links are provided per lesson. A source link does not mean every statement has undergone independent SAP product certification.
+- Lesson inventory is 11 authored lessons; the broader curriculum remains planned.
+
+## Validation
+
+- CI type-check, lint and production build must pass before merge.
+- Manual browser smoke testing remains to be completed by opening the deployed/local app.
+- No Phase 2 changes have been merged into `main` yet.
 
 ## Next actions
 
-1. Check GitHub Actions run for `phase-1-foundation`.
-2. Fix any build, type or lint failures.
-3. Add local persistence and real beginner lesson content.
-4. Add automated UI smoke tests.
-5. Review Phase 1 acceptance criteria before opening a pull request.
+1. Resolve any CI failures on this branch.
+2. Review Phase 2 acceptance criteria and verify the lesson flows.
+3. Open a pull request only after all automated checks pass.
+4. Merge only after the review gate is satisfied.
