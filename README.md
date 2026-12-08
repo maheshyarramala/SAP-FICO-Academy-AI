@@ -37,7 +37,7 @@ Lessons include objectives, English/Telugu explanations, examples, exercises, qu
 - Quiz attempts and saved best scores.
 - Practical Scenario Lab with six interactive business cases, answer feedback and locally saved best scores.
 - AI Tutor interface with English/Telugu modes, six tutoring styles and relevant lesson retrieval; live answers require a separately deployed secure backend.
-- Local browser persistence; no login or AI API key required.
+- Core lessons and local progress work without login or an AI key. The optional AI Tutor requires a separately configured server-side Gemini key and Cloudflare Worker.
 
 ## Technology and local setup
 
