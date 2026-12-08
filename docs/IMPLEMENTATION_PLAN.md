@@ -15,7 +15,8 @@
 - [x] Add bilingual English/Telugu lesson reader and language preference.
 - [x] Add lesson completion, bookmarks, notes and quiz score persistence.
 - [x] Add learning path, practice page, dashboard progress and lesson search.
-- [ ] Complete SAP & ERP foundations lesson content.
+- [x] Add an introductory five-lesson SAP & ERP foundations release.
+- [ ] Expand SAP & ERP content with edition-specific configuration and process detail.
 - [ ] Expand accounting curriculum to the full planned scope.
 - [ ] Add export/restore for local learning records.
 - [ ] Validate accessibility, mobile flows, persistence and CI before merge.
