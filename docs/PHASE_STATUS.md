@@ -174,9 +174,53 @@ Last updated: 2026-12-08
 - [ ] Review configuration terminology, edition/release caveats and cited SAP sources.
 - [ ] Hands-on exercises require an authorised SAP training tenant; none is connected to this app.
 
+
+## Phase 6 — End-to-End Business Processes
+
+**Status: Implemented directly on `main`; automated validation pending. Manual browser, source, Telugu terminology and hands-on SAP tenant review have not yet been performed.**
+
+### Ten bilingual process lessons
+
+1. Procure-to-Pay (P2P): purchase request, PO, goods receipt, GR/IR, invoice verification and supplier payment.
+2. Order-to-Cash (O2C): sales order, delivery, goods issue, billing, receivables and incoming payment.
+3. Record-to-Report (R2R): journals, reconciliations, adjustments, trial balance and financial statements.
+4. Acquire-to-Retire (A2R): acquisition, capitalisation, depreciation, transfer and retirement.
+5. Bank-to-Book: bank statements, matching, clearing and reconciliation.
+6. FI-MM integration: material valuation, goods movements, GR/IR and invoice differences.
+7. FI-SD integration: goods issue, billing, revenue, tax and customer receivables.
+8. FI-CO integration: cost centres, internal orders, profit centres, allocations and settlement.
+9. Month-end and year-end close: close calendar, valuations, reconciliations, review and carryforward.
+10. Integrated distributor case study connecting purchasing, sales, FI, CO and close controls.
+
+### Content and integration
+
+- English and Telugu objectives, explanations, process steps, key takeaways and practical exercises.
+- Two-question bilingual quizzes with answer explanations per lesson.
+- Illustrative accounting impacts, reconciliation points, control checks and exception handling.
+- Integrated into the shared lesson catalogue, learning path, search, bookmarks, notes, quizzes and local progress tracking.
+- Catalogue now contains **54 lessons across seven modules**.
+
+### Important limitations
+
+- Lessons are draft educational material, not verified implementation runbooks or tenant-specific procedures.
+- Journal entries are simplified illustrations; exact postings depend on account determination, valuation, country, ledger, release and configuration.
+- No connected SAP tenant, live transaction posting, automatic process execution or tax calculation is provided.
+- Public Cloud and On-Premise/Private Cloud user interfaces and process capabilities can differ by release and scope.
+- SAP Help/Learning references are starting points; individual process statements and Telugu terminology still require expert review.
+
+### Validation gate
+
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Production build.
+- [ ] Smoke-test all 54 lessons, module navigation, language toggle, quizzes, progress, bookmarks and notes.
+- [ ] Review accounting examples, process variants, SAP edition/release caveats and Telugu terminology.
+- [ ] Hands-on validation in an authorised SAP training tenant; none is connected to this app.
+
 ## Next phases
 
-- Phase 4: Controlling (CO) and additional S/4HANA advanced concepts.
-- Phase 5: Edition-specific Configuration Academy — implemented; validation and manual review pending.
-- Later phases: End-to-end scenarios, AI Tutor, YouTube Academy, interview preparation, Career Center and production QA.
+- Phase 4: Controlling (CO) and additional S/4HANA advanced concepts — implemented.
+- Phase 5: Edition-specific Configuration Academy — implemented; manual review pending.
+- Phase 6: End-to-End Business Processes — implemented; automated validation and manual review pending.
+- Later phases: Practical Scenario Lab, AI Tutor, YouTube Academy, interview preparation, Career Center and production QA.
 
