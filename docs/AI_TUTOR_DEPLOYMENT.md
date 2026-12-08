@@ -10,7 +10,7 @@ The Cloudflare Worker adapter calls the Gemini API server-side. The Gemini API k
 
 This repository does not contain a Gemini key or a deployed Worker. The tutor UI is integrated, but AI requests stay disabled until you deploy and configure the backend.
 
-1. Create a Cloudflare account and install Wrangler locally: `npm install -D wrangler`.
+1. Create a Cloudflare account. From the repository root, install Wrangler locally: `npm install -D wrangler`. Run the following Wrangler commands from `workers/ai-tutor` (the CLI resolves from the parent repository's `node_modules`).
 2. Create a Rate Limiting binding in Cloudflare Workers for the Worker. Configure binding name `RATE_LIMITER`, limit 12 requests, period 60 seconds. If you use Wrangler configuration, add the generated namespace ID to the commented `[[unsafe.bindings]]` example in `workers/ai-tutor/wrangler.toml`. Do not guess or reuse a namespace ID.
 3. Set `ALLOWED_ORIGIN` in `workers/ai-tutor/wrangler.toml` to the exact deployed frontend origin (scheme and host, no path). For local development use `http://localhost:5173` in a separate local Worker configuration.
 4. From `workers/ai-tutor`, authenticate Wrangler and add the Gemini key as a server-side secret:
