@@ -33,7 +33,7 @@ const questions: Question[] = [
 ]
 
 const levels: Level[] = ['Beginner','Intermediate','Advanced']
-const domains: Domain[] = ['All' as Domain,'Accounting','SAP FI','SAP CO','Configuration','Integration','Project & Support','Scenario']
+const domains: string[] = ['All','Accounting','SAP FI','SAP CO','Configuration','Integration','Project & Support','Scenario']
 
 function readAttempts(): Attempt[] {
   try {
