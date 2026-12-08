@@ -29,6 +29,7 @@ Last updated: 2026-12-08
   5. Journal entries and the general ledger.
   6. Financial statements: balance sheet and profit & loss.
 - Each lesson includes learning objectives, English and Telugu explanations, worked business examples, key takeaways, a practical exercise, three knowledge-check questions with explanations, edition context and further-reading links.
+- Five additional SAP & ERP foundation lessons covering ERP/SAP overview, S/4HANA editions, organisational structure, master vs transaction data, and FI integration overview. Total: 11 lessons (6 accounting + 5 SAP foundations).
 - Lesson reader with bilingual side-by-side content.
 - English/Telugu interface toggle; preference saved locally.
 - Learning path with lesson list and completion state.
@@ -41,8 +42,8 @@ Last updated: 2026-12-08
 
 ### Important limitations
 
-- This is an initial accounting content release, not the complete Phase 2 curriculum.
-- SAP & ERP Foundations is mapped but its full lesson set is not authored yet.
+- This is an initial foundation content release, not the complete Phase 2 curriculum.
+- The current SAP & ERP Foundations set is an introductory five-lesson release; advanced configuration, IMG/CBC, edition-specific app steps and release-level details remain for later phases.
 - Content is labelled `draft`; it is original beginner teaching material, not a substitute for authoritative standards or current SAP release documentation.
 - No AI tutor, YouTube integration, hosted database, authentication, cross-device sync or offline service worker is included in this phase.
 - Local progress is browser/device-specific and can be lost if browser site data is cleared. Export/backup is not yet implemented.
