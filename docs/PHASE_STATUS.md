@@ -289,7 +289,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ## Phase 9 — YouTube Academy
 
-**Status: Academy UI, curriculum topic tracks, local learning records and server-side YouTube Data API Worker source implemented directly on `main`. Frontend CI and live API deployment/testing are pending.**
+**Status: Academy UI, curriculum topic tracks, local learning records and server-side YouTube Data API Worker source implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48076374539`. Live API deployment/testing remain pending.**
 
 ### Implemented
 
@@ -312,7 +312,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ### Validation gate
 
-- [ ] TypeScript, ESLint and production build after Phase 9 changes.
+- [x] TypeScript, ESLint and production build — passed in GitHub Actions run `48076374539`.
 - [ ] Deploy Worker and test real video/playlist search and playback.
 - [ ] Test saved items across searches, watched state, notes and refresh persistence.
 - [ ] Test mobile layout, Telugu labels, accessibility, API quota/rate-limit errors and direct-search fallback.
