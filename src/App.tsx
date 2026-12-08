@@ -85,9 +85,9 @@ function AppShell() {
         {searchOpen && <div className="search-panel search-panel-expanded"><Search size={18} /><input autoFocus value={searchTerm} placeholder="Search available lessons..." onChange={(event) => setSearchTerm(event.target.value)} /><kbd onClick={() => setSearchOpen(false)}>ESC</kbd>{searchTerm.trim() && <div className="search-results">{filteredLessons.length ? filteredLessons.map((lesson) => <button key={lesson.id} onClick={() => { navigate(`/lesson/${lesson.id}`); setSearchOpen(false); setSearchTerm('') }}><span>{lesson.title}</span><small>{lesson.module}</small></button>) : <p>No matching lessons yet.</p>}</div>}</div>}
         <div className="page-content"><Routes>
           <Route path="/" element={<Dashboard language={language} learning={learning} />} />
-          <Route path="/learning-path" element={<LearningPath language={language} learning={learning} />} />
+          <Route path="/learning-path" element={<LearningPath learning={learning} />} />
           <Route path="/courses" element={<LearningPath language={language} learning={learning} />} />
-          <Route path="/lesson/:lessonId" element={<LessonPage language={language} learning={learning} toggleBookmark={toggleBookmark} completeLesson={completeLesson} saveNote={saveNote} saveScore={saveScore} />} />
+          <Route path="/lesson/:lessonId" element={<LessonPage learning={learning} toggleBookmark={toggleBookmark} completeLesson={completeLesson} saveNote={saveNote} saveScore={saveScore} />} />
           <Route path="/practice" element={<PracticePage learning={learning} />} />
           <Route path="/scenario-lab" element={<ScenarioLab language={language} />} />
           <Route path="/ai-tutor" element={<AITutor language={language} />} />
@@ -119,7 +119,7 @@ function Dashboard({ language, learning }: { language: Language; learning: Learn
 
 function Stat({ icon, label, value, detail }: { icon: ReactNode; label: string; value: string; detail: string }) { return <article className="stat-card"><div className="stat-icon">{icon}</div><div className="stat-label">{label}</div><strong>{value}</strong><span>{detail}</span></article> }
 
-function LearningPath({ language, learning }: { language: Language; learning: LearningState }) {
+function LearningPath({ learning }: { learning: LearningState }) {
   return <div className="learning-page"><div className="page-intro"><div className="eyebrow">BEGINNER → ADVANCED</div><h1>{'Your learning path'}</h1><p>{'Build your foundation in the right order, starting with accounting before moving into SAP processes.'}</p><div className="path-progress"><div><strong>{learning.completed.length} / {lessons.length}</strong><span> lessons completed</span></div><div className="progress-track"><span style={{ width: `${learning.completed.length / lessons.length * 100}%` }} /></div></div></div>
     {lessonModules.map((module, index) => { const moduleLessons = lessons.filter((lesson) => lesson.moduleId === module.id); return <section className="path-module" key={module.id}><div className="path-module-heading"><span className="module-number">{String(index + 1).padStart(2, '0')}</span><div><h2>{module.title}</h2><p>{module.description}</p></div><span className="module-count">{moduleLessons.length} lessons</span></div>{moduleLessons.length ? <div className="lesson-list">{moduleLessons.map((lesson, lessonIndex) => <LessonRow key={lesson.id} lesson={lesson} complete={learning.completed.includes(lesson.id)} index={lessonIndex} />)}</div> : <div className="module-locked"><Clock3 size={16} /> Detailed SAP & ERP lessons are scheduled for the next content release.</div>}</section> })}
   </div>
@@ -129,7 +129,7 @@ function LessonRow({ lesson, complete, index }: { lesson: Lesson; complete: bool
   return <NavLink to={`/lesson/${lesson.id}`} className="lesson-row"><span className={`lesson-index ${complete ? 'done' : ''}`}>{complete ? <Check size={15} /> : String(index + 1).padStart(2, '0')}</span><span className="lesson-row-copy"><strong>{lesson.title}</strong><small>{lesson.subtitle}</small></span><span className="lesson-duration"><Clock3 size={13} /> {lesson.minutes} min</span><span className={`lesson-status ${complete ? 'completed' : ''}`}>{complete ? 'Completed' : 'Start lesson'}</span><ArrowRight size={16} /></NavLink>
 }
 
-function LessonPage({ language, learning, toggleBookmark, completeLesson, saveNote, saveScore }: { language: Language; learning: LearningState; toggleBookmark: (id: string) => void; completeLesson: (id: string) => void; saveNote: (id: string, note: string) => void; saveScore: (id: string, score: number) => void }) {
+function LessonPage({ learning, toggleBookmark, completeLesson, saveNote, saveScore }: { learning: LearningState; toggleBookmark: (id: string) => void; completeLesson: (id: string) => void; saveNote: (id: string, note: string) => void; saveScore: (id: string, score: number) => void }) {
   const { lessonId = '' } = useParams()
   const lesson = lessons.find((item) => item.id === lessonId)
   const [selected, setSelected] = useState<Record<number, number>>({})
