@@ -42,6 +42,7 @@ Lessons include objectives, English/Telugu explanations, examples, exercises, qu
 - YouTube Academy with topic discovery, curated learning tracks, video/playlist search, embedded playback, saved items, watched status and personal notes. API search requires a separately deployed secure backend; direct YouTube search remains available.
 - Interview Preparation Academy with 18 initial authored questions, three difficulty levels, seven domains, practice/mock sessions, suggested answers, follow-up questions, keyword-coverage feedback and local attempt history. Scoring is not AI or semantic assessment; see Phase Status for limitations.
 - Career Center with a local job application tracker, follow-up dates, CSV export, job-description skill matching and a user-entered resume draft builder. No job scraping, automatic applications or fabricated resume content; see Phase Status for limitations.
+- Phase 12: release hardening adds guarded browser storage, validated external job links, static-host SPA routing, baseline security headers, static release checks in CI and a Cloudflare Pages/Netlify deployment guide. Manual browser/accessibility/live-service validation, a dependency lockfile and actual hosting deployment remain outstanding.
 - Core lessons and local progress work without login or an AI key. The optional AI Tutor requires a separately configured server-side Gemini key and Cloudflare Worker.
 
 ## Technology and local setup
