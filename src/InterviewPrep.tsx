@@ -137,7 +137,7 @@ export default function InterviewPrep({ language }: { language: Language }) {
       </div>}
     </section> : <div className="interview-empty"><strong>Session complete</strong><button className="primary-button" onClick={stop}>Back to practice setup</button></div>}
 
-    <div className="interview-disclaimer"><CircleHelp size={17}/><p><strong>How scoring works:</strong> Scores are based on whether key terms from each question's rubric appear in your written answer. It does not understand meaning, grammar or equivalent wording, and it does not call an AI service. Treat the score as a revision hint, not a hiring assessment. SAP behaviour and configuration can vary by edition, release and customer setup.</p></div>
+    <div className="interview-disclaimer"><CircleHelp size={17}/><p><strong>How scoring works:</strong> Scores are based on whether English key terms from each question's rubric appear in your written answer. Telugu-only prose or equivalent wording may be under-counted, so retain key SAP/accounting terms in English. It does not understand meaning or grammar and does not call an AI service. Treat the score as a revision hint, not a hiring assessment. SAP behaviour and configuration can vary by edition, release and customer setup.</p></div>
     <div className="interview-bottom-actions"><button className="outline-button" onClick={()=>{if(window.confirm('Clear all interview practice history from this browser?')){setAttempts([]);localStorage.removeItem(STORE)}}}><RotateCcw size={14}/> Clear practice history</button></div>
   </div>
 }
