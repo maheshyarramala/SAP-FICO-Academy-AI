@@ -76,7 +76,7 @@ Last updated: 2026-12-08
 
 ## Phase 4 — SAP Controlling (CO) and Advanced S/4HANA
 
-**Status: Implemented directly on `main`; automated validation pending. Manual browser, technical-source and Telugu terminology review remain outstanding.**
+**Status: Implemented directly on `main`; TypeScript, ESLint and production build passed. Manual browser, technical-source and Telugu terminology review remain outstanding.**
 
 ### Nine bilingual CO lessons
 
@@ -116,9 +116,9 @@ Last updated: 2026-12-08
 
 ### Validation gate
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Production build.
+- [x] TypeScript type-check — passed in GitHub Actions runs `48069194077`, `48069221159` and `48069249617`.
+- [x] ESLint — passed in the same runs.
+- [x] Production build — passed in the same runs.
 - [ ] Smoke test all 31 lessons, module navigation, bilingual toggle, quizzes, progress, bookmarks and notes.
 - [ ] Review CO calculations, accounting terminology, SAP edition/release caveats and source accuracy.
 
