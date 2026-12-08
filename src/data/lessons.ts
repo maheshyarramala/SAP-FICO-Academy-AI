@@ -1,4 +1,5 @@
 import { sapFoundationLessons } from './sap-foundations'
+import { fiLessons } from './fi-lessons'
 
 export type LessonSection = { heading: string; english: string[]; telugu: string[] }
 export type QuizQuestion = { question: string; questionTe: string; options: string[]; optionsTe: string[]; answer: number; explanation: string; explanationTe: string }
@@ -147,9 +148,10 @@ const accountingLessons: Lesson[] = [
 }
 ]
 
-export const lessons: Lesson[] = [...accountingLessons, ...sapFoundationLessons]
+export const lessons: Lesson[] = [...accountingLessons, ...sapFoundationLessons, ...fiLessons]
 
 export const lessonModules = [
  {id:'accounting',title:'Accounting Fundamentals',titleTe:'అకౌంటింగ్ ప్రాథమికాలు',description:'Build the accounting knowledge needed before touching SAP.',descriptionTe:'SAP నేర్చుకునే ముందు అవసరమైన అకౌంటింగ్ పరిజ్ఞానాన్ని నిర్మించుకోండి.'},
  {id:'sap-foundations',title:'SAP & ERP Foundations',titleTe:'SAP మరియు ERP ప్రాథమికాలు',description:'Understand ERP, SAP S/4HANA and how business processes connect.',descriptionTe:'ERP, SAP S/4HANA మరియు వ్యాపార ప్రక్రియల అనుసంధానాన్ని అర్థం చేసుకోండి.'},
+ {id:'fi',title:'SAP Financial Accounting (FI)',titleTe:'SAP ఫైనాన్షియల్ అకౌంటింగ్ (FI)',description:'Learn GL, AP, AR, Asset Accounting, Bank Accounting, India tax concepts and financial closing.',descriptionTe:'GL, AP, AR, Asset Accounting, Bank Accounting, India Tax Concepts మరియు Financial Closing నేర్చుకోండి.'},
 ]
