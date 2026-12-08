@@ -1,6 +1,6 @@
 # SAP FICO Academy AI
 
-A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learning web app with English and Telugu explanations.
+A personal, beginner-first, English-only SAP S/4HANA Finance (FI) and Controlling (CO) learning web app.
 
 ## Current status
 
@@ -18,7 +18,7 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 
 ## Available learning content
 
-**54 bilingual lessons across seven modules:**
+**54 English lessons across seven modules:**
 
 - Accounting Fundamentals — 6 lessons.
 - SAP & ERP Foundations — 5 lessons.
@@ -28,12 +28,12 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - SAP Configuration Academy — 13 lessons: six On-Premise/Private Cloud lessons, four Public Cloud lessons and three cross-edition consultant lessons.
 - End-to-End Business Processes — 10 lessons covering P2P, O2C, R2R, A2R, Bank-to-Book, FI-MM, FI-SD, FI-CO, period/year-end close and an integrated case study.
 
-Lessons include objectives, English/Telugu explanations, examples, exercises, quizzes with explanations, key takeaways and further reading. SAP content is marked draft and includes edition/release caveats. Configuration and process lessons are draft educational material: the app does not connect to SAP, execute IMG/CBC configuration or post live transactions.
+Lessons include objectives, English explanations, examples, exercises, quizzes with explanations, key takeaways and further reading. SAP content is marked draft and includes edition/release caveats. Configuration and process lessons are draft educational material: the app does not connect to SAP, execute IMG/CBC configuration or post live transactions.
 
 ## Learning features
 
 - Learning path and searchable lesson catalogue.
-- English/Telugu interface and lesson content.
+- English-only interface and lesson content.
 - Lesson completion and dashboard progress.
 - Bookmarks and personal notes.
 - Quiz attempts and saved best scores.
