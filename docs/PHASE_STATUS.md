@@ -258,7 +258,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ## Phase 8 — AI Tutor
 
-**Status: Frontend and server-side provider adapter implemented directly on `main`. Live AI activation requires external Cloudflare/Gemini setup; deployment and end-to-end tests remain pending.**
+**Status: Frontend and server-side provider adapter implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48075106684`. Live AI activation requires external Cloudflare/Gemini setup; deployment and end-to-end tests remain pending.**
 
 ### Implemented
 
@@ -280,7 +280,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ### Validation gate
 
-- [ ] TypeScript type-check, ESLint and production build after Phase 8 commits.
+- [x] TypeScript type-check, ESLint and production build — passed in GitHub Actions run `48075106684`.
 - [ ] Deploy and configure Cloudflare Worker, Gemini secret, exact allowed origin and rate limiter.
 - [ ] Test English/Telugu, all six modes, retrieval, source links, CORS, size limits, rate limiting and provider errors.
 - [ ] Verify API key is absent from client bundle, source maps, browser storage and Git history.
