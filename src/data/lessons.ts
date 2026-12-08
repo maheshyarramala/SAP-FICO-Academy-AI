@@ -1,3 +1,5 @@
+import { sapFoundationLessons } from './sap-foundations'
+
 export type LessonSection = { heading: string; english: string[]; telugu: string[] }
 export type QuizQuestion = { question: string; questionTe: string; options: string[]; optionsTe: string[]; answer: number; explanation: string; explanationTe: string }
 export type Lesson = {
@@ -9,7 +11,7 @@ export type Lesson = {
   sources: { label: string; url: string }[];
 }
 
-export const lessons: Lesson[] = [
+const accountingLessons: Lesson[] = [
 {
  id:'what-is-accounting', module:'Accounting Fundamentals', moduleId:'accounting', title:'What is accounting?', titleTe:'అకౌంటింగ్ అంటే ఏమిటి?', subtitle:'Understand how a business records and communicates its financial activity.', minutes:10, level:'Beginner',
  objectives:['Explain why businesses use accounting','Identify a business transaction','Distinguish recording from analysing financial information'],
@@ -144,6 +146,8 @@ export const lessons: Lesson[] = [
  sources:[{label:'IFRS — IAS 1 Presentation of Financial Statements',url:'https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/'}]
 }
 ]
+
+export const lessons: Lesson[] = [...accountingLessons, ...sapFoundationLessons]
 
 export const lessonModules = [
  {id:'accounting',title:'Accounting Fundamentals',titleTe:'అకౌంటింగ్ ప్రాథమికాలు',description:'Build the accounting knowledge needed before touching SAP.',descriptionTe:'SAP నేర్చుకునే ముందు అవసరమైన అకౌంటింగ్ పరిజ్ఞానాన్ని నిర్మించుకోండి.'},
