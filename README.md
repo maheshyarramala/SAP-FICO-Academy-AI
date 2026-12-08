@@ -18,7 +18,7 @@ A personal, beginner-first, English-only SAP S/4HANA Finance (FI) and Controllin
 
 ## Available learning content
 
-**54 English lessons across seven modules:**
+**68 English lessons across eight modules:**
 
 - Accounting Fundamentals — 6 lessons.
 - SAP & ERP Foundations — 5 lessons.
@@ -26,11 +26,11 @@ A personal, beginner-first, English-only SAP S/4HANA Finance (FI) and Controllin
 - SAP Controlling (CO) — 9 lessons covering CO structure, cost centres, activity types, allocations, internal orders, profit centres, product costing, production variances/WIP, CO-PA/Margin Analysis and FI–CO integration.
 - S/4HANA Advanced Finance — 2 lessons covering Material Ledger/actual costing and embedded analytics/CDS reporting.
 - SAP Configuration Academy — 13 lessons: six On-Premise/Private Cloud lessons, four Public Cloud lessons and three cross-edition consultant lessons.
-- End-to-End Business Processes — 10 lessons covering P2P, O2C, R2R, A2R, Bank-to-Book, FI-MM, FI-SD, FI-CO, period/year-end close and an integrated case study.
+- End-to-End Business Processes — 10 lessons covering P2P, O2C, R2R, A2R, Bank-to-Book, FI-MM, FI-SD, FI-CO, period/year-end close and an integrated case study.\n- S/4HANA Finance Configuration & Project Delivery — 14 source-informed lessons covering project preparation, fit-gap, global settings, G/L, AP, AR, assets, banking, CO, profitability, product costing, Group Reporting, migration, testing and go-live. The source is a 2019 SAP PRESS guide; lessons are original summaries and remain review-needed until checked against a target release.
 
-Lessons include objectives, English explanations, examples, exercises, quizzes with explanations, key takeaways and further reading. SAP content is marked draft and includes edition/release caveats. Configuration and process lessons are draft educational material: the app does not connect to SAP, execute IMG/CBC configuration or post live transactions.
+Lessons include objectives, English explanations, examples, exercises, quizzes with explanations, key takeaways and further reading. SAP content is marked draft or review-needed and includes edition/release caveats. Configuration and process lessons are draft educational material: the app does not connect to SAP, execute IMG/CBC configuration or post live transactions.
 
-## Learning features
+## Source-informed content\n\nThe additional configuration/project-delivery lessons are informed by Stoil Jotev, *Configuring SAP S/4HANA Finance* (SAP PRESS / Rheinwerk, 2019; https://www.sap-press.com/4857). The academy uses original explanations and exercises with chapter/page references; it does not reproduce the book. Because the source predates current S/4HANA releases, configuration paths, apps, Public Cloud activities and tax details must be verified for the target system.\n\n## Learning features
 
 - Learning path and searchable lesson catalogue.
 - English-only interface and lesson content.
