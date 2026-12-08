@@ -62,9 +62,12 @@
 - [ ] Complete desktop/mobile and Telugu manual smoke tests.
 
 ## Phase 8 — AI Tutor
-- Provider abstraction, secure proxy, optional BYOK, retrieval from verified course content.
-- Explain simply/in depth, Telugu support, examples, journal entries, configuration, troubleshooting and JD analysis.
-- Useful non-AI fallback and usage/error handling.
+- [x] Add bilingual tutor page with six modes: simple/deep explanation, journal entries, configuration, troubleshooting and interview preparation.
+- [x] Retrieve up to four matching Academy lessons and attach related lesson links to each answer.
+- [x] Add server-side Gemini Worker adapter with secret-only API key, exact-origin CORS, request limits and required per-IP rate limiter.
+- [x] Document deployment, privacy, cost and validation steps; no provider secret is stored in the repository.
+- [ ] Deploy/configure the Worker, Gemini secret, rate limiter and frontend endpoint.
+- [ ] Run CI and manual English/Telugu, security and response-quality tests.
 
 ## Phase 9 — YouTube Academy
 - API-backed metadata search, embedded playback, topic filters, curated playlists, notes and watch progress.
