@@ -9,20 +9,22 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - Phase 2: Accounting and SAP & ERP Foundations merged to `main`.
 - Phase 3: SAP Financial Accounting (FI) content implemented directly on `main`; automated checks passed. Manual browser and content review remain outstanding.
 - Phase 4: SAP Controlling (CO) and advanced S/4HANA content implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions. Manual browser and content review remain outstanding.
-- Phase 5: SAP Configuration Academy implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions. Manual review remains outstanding.
+- Phase 5: SAP Configuration Academy implemented directly on `main`; automated checks passed. Manual review remains outstanding.
+- Phase 6: End-to-End Business Processes implemented directly on `main`; automated validation is pending.
 
 ## Available learning content
 
-**44 bilingual lessons across six modules:**
+**54 bilingual lessons across seven modules:**
 
 - Accounting Fundamentals — 6 lessons.
 - SAP & ERP Foundations — 5 lessons.
 - SAP Financial Accounting (FI) — 9 lessons covering GL, AP, AR, Asset Accounting, Bank Accounting, India GST/TDS concepts, period-end/year-end close, ledgers/parallel accounting and document splitting.
 - SAP Controlling (CO) — 9 lessons covering CO structure, cost centres, activity types, allocations, internal orders, profit centres, product costing, production variances/WIP, CO-PA/Margin Analysis and FI–CO integration.
 - S/4HANA Advanced Finance — 2 lessons covering Material Ledger/actual costing and embedded analytics/CDS reporting.
-- SAP Configuration Academy — 13 lessons: six On-Premise/Private Cloud lessons (IMG/SPRO, enterprise structure, FI/CO and subledger configuration concepts), four Public Cloud lessons (CBC, scope, configuration activities, transports and extensibility), and three cross-edition lessons (fit-to-standard, blueprint, testing and cutover).
+- SAP Configuration Academy — 13 lessons: six On-Premise/Private Cloud lessons, four Public Cloud lessons and three cross-edition consultant lessons.
+- End-to-End Business Processes — 10 lessons covering P2P, O2C, R2R, A2R, Bank-to-Book, FI-MM, FI-SD, FI-CO, period/year-end close and an integrated case study.
 
-Lessons include objectives, English/Telugu explanations, examples, exercises, quizzes with explanations, key takeaways and further reading. SAP content is marked draft and includes edition/release caveats. Configuration lessons are educational simulations: the app does not connect to SAP or execute IMG/CBC configuration.
+Lessons include objectives, English/Telugu explanations, examples, exercises, quizzes with explanations, key takeaways and further reading. SAP content is marked draft and includes edition/release caveats. Configuration and process lessons are draft educational material: the app does not connect to SAP, execute IMG/CBC configuration or post live transactions.
 
 ## Learning features
 
