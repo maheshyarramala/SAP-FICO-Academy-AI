@@ -22,7 +22,7 @@ const suggestions = [
   {en:'What is the Universal Journal (ACDOCA)?',te:'Universal Journal (ACDOCA) అంటే ఏమిటి?'},
 ]
 function retrieve(query: string): Lesson[] {
-  const terms = query.toLowerCase().split(/[^a-z0-9\u0C00-\u0C7F]+/).filter(x=>x.length>2)
+  const terms = query.toLowerCase().split(/[\s.,!?;:()]+/).filter(x=>x.length>2)
   return lessons.map(lesson=>{
     const haystack=[lesson.title,lesson.titleTe,lesson.module,lesson.subtitle,...lesson.objectives,...lesson.objectivesTe,...lesson.sections.flatMap(s=>[s.heading,...s.english,...s.telugu])].join(' ').toLowerCase()
     const score=terms.reduce((n,term)=>n+(haystack.includes(term)?1:0),0)
