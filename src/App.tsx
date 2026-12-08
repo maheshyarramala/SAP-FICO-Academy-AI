@@ -6,6 +6,7 @@ import {
 } from 'lucide-react'
 import { navigationGroups } from './data/navigation'
 import { lessons, lessonModules, type Lesson } from './data/lessons'
+import ScenarioLab from './ScenarioLab'
 
 type Language = 'en' | 'te'
 type LearningState = { completed: string[]; bookmarks: string[]; notes: Record<string, string>; quizScores: Record<string, number> }
@@ -84,6 +85,7 @@ function AppShell() {
           <Route path="/courses" element={<LearningPath language={language} learning={learning} />} />
           <Route path="/lesson/:lessonId" element={<LessonPage language={language} learning={learning} toggleBookmark={toggleBookmark} completeLesson={completeLesson} saveNote={saveNote} saveScore={saveScore} />} />
           <Route path="/practice" element={<PracticePage language={language} learning={learning} />} />
+          <Route path="/scenario-lab" element={<ScenarioLab language={language} />} />
           <Route path="/notes" element={<NotesPage language={language} learning={learning} />} />
           <Route path="*" element={<ComingSoon title={pageTitle} />} />
         </Routes></div>
