@@ -83,7 +83,7 @@ function AppShell() {
           <Route path="/learning-path" element={<LearningPath language={language} learning={learning} />} />
           <Route path="/courses" element={<LearningPath language={language} learning={learning} />} />
           <Route path="/lesson/:lessonId" element={<LessonPage language={language} learning={learning} toggleBookmark={toggleBookmark} completeLesson={completeLesson} saveNote={saveNote} saveScore={saveScore} />} />
-          <Route path="/practice" element={<PracticePage language={language} learning={learning} saveScore={saveScore} />} />
+          <Route path="/practice" element={<PracticePage language={language} learning={learning} />} />
           <Route path="*" element={<ComingSoon title={pageTitle} />} />
         </Routes></div>
       </main>
@@ -121,22 +121,21 @@ function LessonRow({ lesson, language, complete, index }: { lesson: Lesson; lang
 function LessonPage({ language, learning, toggleBookmark, completeLesson, saveNote, saveScore }: { language: Language; learning: LearningState; toggleBookmark: (id: string) => void; completeLesson: (id: string) => void; saveNote: (id: string, note: string) => void; saveScore: (id: string, score: number) => void }) {
   const { lessonId = '' } = useParams()
   const lesson = lessons.find((item) => item.id === lessonId)
-  if (!lesson) return <div className="coming-page"><h1>Lesson not found</h1><NavLink to="/learning-path" className="primary-button">Back to learning path</NavLink></div>
   const te = language === 'te'
   const [selected, setSelected] = useState<Record<number, number>>({})
   const [submitted, setSubmitted] = useState(false)
-  const [note, setNote] = useState(learning.notes[lesson.id] ?? '')
+  const [note, setNote] = useState('')
+  const navigate = useNavigate()
+  useEffect(() => { setSelected({}); setSubmitted(false); setNote(lesson ? learning.notes[lesson.id] ?? '' : '') }, [lessonId, learning.notes, lesson])
+  if (!lesson) return <div className="coming-page"><h1>Lesson not found</h1><NavLink to="/learning-path" className="primary-button">Back to learning path</NavLink></div>
   const bookmarked = learning.bookmarks.includes(lesson.id)
   const completed = learning.completed.includes(lesson.id)
-  const score = lesson.quiz.filter((question, index) => selected[index] === question.answer).length
-  const navigate = useNavigate()
-  useEffect(() => { setSelected({}); setSubmitted(false); setNote(learning.notes[lesson.id] ?? '') }, [lesson.id])
   const nextLesson = lessons[lessons.findIndex((item) => item.id === lesson.id) + 1]
   return <article className="lesson-page">
     <div className="lesson-topline"><NavLink to="/learning-path" className="back-link"><ArrowLeft size={15} /> Learning path</NavLink><div className="lesson-actions"><button className={`outline-button ${bookmarked ? 'selected' : ''}`} onClick={() => toggleBookmark(lesson.id)}>{bookmarked ? <BookmarkCheck size={15} /> : <Bookmark size={15} />}{bookmarked ? 'Saved' : 'Bookmark'}</button><span className="edition-chip">General accounting</span></div></div>
     <header className="lesson-header"><div className="eyebrow">{lesson.module.toUpperCase()} · {lesson.level.toUpperCase()}</div><h1>{te ? lesson.titleTe : lesson.title}</h1><p>{lesson.subtitle}</p><div className="lesson-meta"><span><Clock3 size={14} /> {lesson.minutes} min read</span><span><Languages size={14} /> English + తెలుగు</span><span className={`status-chip status-${lesson.status}`}>{lesson.status.replace('-', ' ')}</span></div></header>
     <section className="objectives-card"><h2>{te ? 'ఈ పాఠం లక్ష్యాలు' : 'What you will learn'}</h2><ul>{(te ? lesson.objectivesTe : lesson.objectives).map((objective) => <li key={objective}><CheckCircle2 size={15} />{objective}</li>)}</ul></section>
-    <div className="lesson-content">{lesson.sections.map((section, index) => <section className="lesson-section" key={section.heading}><h2>{section.heading}</h2><div className="bilingual-block"><div><span className="language-label">ENGLISH</span>{section.english.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div><div className="telugu-content"><span className="language-label">తెలుగు</span>{section.telugu.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></div></section>)}</div>
+    <div className="lesson-content">{lesson.sections.map((section) => <section className="lesson-section" key={section.heading}><h2>{section.heading}</h2><div className="bilingual-block"><div><span className="language-label">ENGLISH</span>{section.english.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div><div className="telugu-content"><span className="language-label">తెలుగు</span>{section.telugu.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></div></section>)}</div>
     <section className="takeaways-card"><h2>{te ? 'ముఖ్యమైన అంశాలు' : 'Key takeaways'}</h2><ul>{(te ? lesson.keyTakeawaysTe : lesson.keyTakeaways).map((item) => <li key={item}>{item}</li>)}</ul></section>
     <section className="exercise-card"><div className="eyebrow">PRACTICAL EXERCISE</div><h2>{te ? 'మీ వంతు' : 'Try it yourself'}</h2><p>{te ? lesson.exerciseTe : lesson.exercise}</p></section>
     <Quiz lesson={lesson} language={language} selected={selected} setSelected={setSelected} submitted={submitted} setSubmitted={setSubmitted} onScore={(value) => saveScore(lesson.id, value)} />
@@ -152,7 +151,7 @@ function Quiz({ lesson, language, selected, setSelected, submitted, setSubmitted
   return <section className="quiz-card"><div className="eyebrow">KNOWLEDGE CHECK</div><h2>{te ? 'మీ అవగాహనను పరీక్షించుకోండి' : 'Check your understanding'}</h2><p>{te ? 'ప్రతి ప్రశ్నకు ఒక సమాధానం ఎంచుకోండి.' : 'Choose one answer for each question. You can review the explanations after submitting.'}</p>{lesson.quiz.map((question, index) => <div className="quiz-question" key={question.question}><h3>{index + 1}. {te ? question.questionTe : question.question}</h3><div className="quiz-options">{(te ? question.optionsTe : question.options).map((option, optionIndex) => { const isCorrect = submitted && optionIndex === question.answer; const isWrong = submitted && selected[index] === optionIndex && optionIndex !== question.answer; return <button key={option} disabled={submitted} className={`quiz-option ${selected[index] === optionIndex ? 'chosen' : ''} ${isCorrect ? 'correct' : ''} ${isWrong ? 'wrong' : ''}`} onClick={() => setSelected({ ...selected, [index]: optionIndex })}><span className="option-letter">{String.fromCharCode(65 + optionIndex)}</span>{option}{isCorrect && <Check size={15} />}</button> })}</div>{submitted && <div className="quiz-explanation"><strong>{selected[index] === question.answer ? 'Correct' : 'Review this concept'}</strong><p>{te ? question.explanationTe : question.explanation}</p></div>}</div>)}<div className="quiz-footer">{submitted ? <><strong>Score: {score} / {lesson.quiz.length}</strong><button className="outline-button" onClick={() => { setSelected({}); setSubmitted(false) }}>Try again</button></> : <button className="primary-button" disabled={Object.keys(selected).length !== lesson.quiz.length} onClick={() => { setSubmitted(true); onScore(Math.round(score / lesson.quiz.length * 100)) }}>Submit answers <ArrowRight size={15} /></button>}</div></section>
 }
 
-function PracticePage({ language, learning, saveScore }: { language: Language; learning: LearningState; saveScore: (id: string, score: number) => void }) {
+function PracticePage({ language, learning }: { language: Language; learning: LearningState }) {
   return <div className="learning-page"><div className="page-intro"><div className="eyebrow">PRACTICE & REVIEW</div><h1>{language === 'te' ? 'అభ్యాసం మరియు క్విజ్‌లు' : 'Practice & quizzes'}</h1><p>Review the concepts you have studied. Your best score for each lesson is stored locally.</p></div><div className="practice-grid">{lessons.map((lesson) => <div className="practice-card" key={lesson.id}><div><span className="eyebrow">{lesson.module}</span><h3>{language === 'te' ? lesson.titleTe : lesson.title}</h3><p>{lesson.quiz.length} questions · {learning.quizScores[lesson.id] !== undefined ? `Best score: ${learning.quizScores[lesson.id]}%` : 'Not attempted yet'}</p></div><NavLink to={`/lesson/${lesson.id}`} className="outline-button">Open quiz <ArrowRight size={14} /></NavLink></div>)}</div></div>
 }
 
