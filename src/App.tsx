@@ -5,10 +5,7 @@ import {
   Clock3, Command, GraduationCap, Menu, Play, Search, Sparkles, Target, X, Languages, Check,
 } from 'lucide-react'
 import { navigationGroups } from './data/navigation'
-import { lessons as accountingLessons, lessonModules, type Lesson } from './data/lessons'
-import { sapFoundationLessons } from './data/sap-foundations'
-
-const lessons: Lesson[] = [...accountingLessons, ...sapFoundationLessons]
+import { lessons, lessonModules, type Lesson } from './data/lessons'
 
 type Language = 'en' | 'te'
 type LearningState = { completed: string[]; bookmarks: string[]; notes: Record<string, string>; quizScores: Record<string, number> }
@@ -136,7 +133,7 @@ function LessonPage({ language, learning, toggleBookmark, completeLesson, saveNo
   const completed = learning.completed.includes(lesson.id)
   const nextLesson = lessons[lessons.findIndex((item) => item.id === lesson.id) + 1]
   return <article className="lesson-page">
-    <div className="lesson-topline"><NavLink to="/learning-path" className="back-link"><ArrowLeft size={15} /> Learning path</NavLink><div className="lesson-actions"><button className={`outline-button ${bookmarked ? 'selected' : ''}`} onClick={() => toggleBookmark(lesson.id)}>{bookmarked ? <BookmarkCheck size={15} /> : <Bookmark size={15} />}{bookmarked ? 'Saved' : 'Bookmark'}</button><span className="edition-chip">{lesson.moduleId === "sap-foundations" ? "SAP S/4HANA foundation" : "Accounting foundation"}</span></div></div>
+    <div className="lesson-topline"><NavLink to="/learning-path" className="back-link"><ArrowLeft size={15} /> Learning path</NavLink><div className="lesson-actions"><button className={`outline-button ${bookmarked ? 'selected' : ''}`} onClick={() => toggleBookmark(lesson.id)}>{bookmarked ? <BookmarkCheck size={15} /> : <Bookmark size={15} />}{bookmarked ? 'Saved' : 'Bookmark'}</button><span className="edition-chip">{lesson.moduleId === "sap-foundations" ? "SAP S/4HANA foundation" : lesson.moduleId === "fi" ? "SAP FI" : "Accounting foundation"}</span></div></div>
     <header className="lesson-header"><div className="eyebrow">{lesson.module.toUpperCase()} · {lesson.level.toUpperCase()}</div><h1>{te ? lesson.titleTe : lesson.title}</h1><p>{lesson.subtitle}</p><div className="lesson-meta"><span><Clock3 size={14} /> {lesson.minutes} min read</span><span><Languages size={14} /> English + తెలుగు</span><span className={`status-chip status-${lesson.status}`}>{lesson.status.replace('-', ' ')}</span></div></header>
     <section className="objectives-card"><h2>{te ? 'ఈ పాఠం లక్ష్యాలు' : 'What you will learn'}</h2><ul>{(te ? lesson.objectivesTe : lesson.objectives).map((objective) => <li key={objective}><CheckCircle2 size={15} />{objective}</li>)}</ul></section>
     <div className="lesson-content">{lesson.sections.map((section) => <section className="lesson-section" key={section.heading}><h2>{section.heading}</h2><div className="bilingual-block"><div><span className="language-label">ENGLISH</span>{section.english.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div><div className="telugu-content"><span className="language-label">తెలుగు</span>{section.telugu.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></div></section>)}</div>
