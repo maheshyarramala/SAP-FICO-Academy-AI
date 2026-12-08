@@ -74,6 +74,54 @@ Last updated: 2026-12-08
 - [ ] Manual smoke test of all 20 lessons, language toggle, quizzes, progress, bookmarks and notes.
 - [ ] Review GST/TDS disclaimers, accounting examples and SAP edition/release terminology.
 
+## Phase 4 — SAP Controlling (CO) and Advanced S/4HANA
+
+**Status: Implemented directly on `main`; automated validation pending. Manual browser, technical-source and Telugu terminology review remain outstanding.**
+
+### Nine bilingual CO lessons
+
+1. Introduction to SAP Controlling and its organisational structure.
+2. Cost Centre Accounting: master data, planning and actual costs.
+3. Activity Types, Statistical Key Figures and Cost Allocations.
+4. Internal Orders: collecting, monitoring and settling costs.
+5. Profit Centre Accounting and responsibility reporting.
+6. Product Costing: cost estimates and cost components.
+7. Production Variances, WIP and Settlement.
+8. Profitability Analysis (CO-PA) and Margin Analysis.
+9. FI–CO Integration and the Universal Journal.
+
+### Two advanced S/4HANA lessons
+
+10. Material Ledger and Actual Costing fundamentals.
+11. S/4HANA Finance reporting and embedded analytics.
+
+### Learning content and integration
+
+- English and Telugu objectives, detailed explanations, examples and key takeaways.
+- Practical INR calculations and business exercises.
+- Three-question quizzes with bilingual answer explanations per lesson.
+- Common controls, error analysis and troubleshooting guidance.
+- Edition/release caveats and SAP Help / SAP Learning further-reading links.
+- Integrated into the shared catalogue, learning path, search, bookmarks, notes, quizzes and progress tracking.
+- Lesson catalogue now contains 31 lessons: 6 Accounting, 5 SAP Foundations, 9 FI, 9 CO and 2 S/4HANA Advanced.
+
+### Important limitations
+
+- All Phase 4 lessons are draft learning material, not verified implementation runbooks.
+- No step-by-step IMG/SPRO or Public Cloud CBC configuration has been added; that is Phase 5.
+- No connected SAP tenant, live postings, costing runs, allocation runs or analytics backend.
+- Material Ledger and actual costing are explained separately; actual costing is not implied to be active in every customer system.
+- CO-PA approaches, Margin Analysis, apps, CDS views and technical details vary by release and deployment edition.
+- Manual browser, mobile, accessibility, technical-source and Telugu terminology review remains outstanding.
+
+### Validation gate
+
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Production build.
+- [ ] Smoke test all 31 lessons, module navigation, bilingual toggle, quizzes, progress, bookmarks and notes.
+- [ ] Review CO calculations, accounting terminology, SAP edition/release caveats and source accuracy.
+
 ## Next phases
 
 - Phase 4: Controlling (CO) and additional S/4HANA advanced concepts.
