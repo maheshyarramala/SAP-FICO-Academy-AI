@@ -13,4 +13,4 @@ compatibility_date = "2026-12-08"
 
 [vars]
 ALLOWED_ORIGIN = "https://YOUR-DEPLOYED-ACADEMY-DOMAIN"
-GEMINI_MODEL = "gemini-2.0-flash"
+GEMINI_MODEL = "gemini-2.5-flash"
