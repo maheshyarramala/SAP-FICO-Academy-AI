@@ -46,8 +46,12 @@
 - [ ] Complete manual UI, source, Telugu and hands-on tenant review.
 
 ## Phase 6 — End-to-end business processes
-- Procure-to-Pay, Order-to-Cash, Record-to-Report, Acquire-to-Retire, Bank-to-Book.
-- FI-MM, FI-SD, FI-CO integration and period/year-end close.
+- [x] Add ten bilingual lessons for P2P, O2C, R2R, A2R and Bank-to-Book.
+- [x] Add FI-MM, FI-SD and FI-CO integration, month/year-end close and integrated case study.
+- [x] Include process steps, illustrative accounting impact, controls, reconciliation, exception handling, exercises and bilingual quizzes.
+- [x] Integrate lessons into the shared catalogue, learning path, search and local progress features.
+- [ ] Pass TypeScript, lint and production build in GitHub Actions.
+- [ ] Complete manual UI, SAP source, Telugu and hands-on tenant review.
 
 ## Phase 7 — Practical Scenario Lab
 - Simulated vendor/customer invoices and payments, GL, assets, depreciation, bank reconciliation, valuation, CO postings, intercompany and closing.
