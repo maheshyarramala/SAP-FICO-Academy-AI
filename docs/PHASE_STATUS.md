@@ -317,3 +317,34 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 - [ ] Test saved items across searches, watched state, notes and refresh persistence.
 - [ ] Test mobile layout, Telugu labels, accessibility, API quota/rate-limit errors and direct-search fallback.
 - [ ] Verify the API key is absent from browser bundles, source maps, browser storage and Git history.
+
+## Phase 10 — Interview Preparation Academy
+
+**Status: Implemented directly on `main`; automated validation is pending.** The new page is connected at `/interviews` through the existing Interview Prep navigation item.
+
+### Current release
+
+- 18 authored questions across Beginner, Intermediate and Advanced levels.
+- Seven domains: Accounting, SAP FI, SAP CO, Configuration, Integration, Project & Support, and Scenario.
+- Practice-all and five-question mock interview sessions, filtered by level and domain.
+- Written answer submission with a transparent 0–10 keyword-coverage rubric, matched/missed concept feedback, suggested answer and follow-up question.
+- Attempt history, average score, strong-answer count and weakest-domain revision suggestions.
+- English/Telugu question prompts and suggested answers; technical SAP/accounting terms remain in English.
+- Attempts persist in browser localStorage only; no login, cloud sync, AI service or API key is required.
+
+### Scoring and content limitations
+
+- Scoring checks for listed English keywords/phrases. It does not understand meaning, grammar, equivalent wording or answer quality; Telugu-only prose can be under-scored. Users should retain key SAP/accounting terms in English when practising.
+- This is a guided revision signal, not AI assessment, a hiring score or a substitute for interviewer feedback.
+- The 18 questions are an initial authored bank, not completion of the longer roadmap inventory. No 500/200 question-bank target is claimed as complete.
+- Suggested answers are educational drafts. Validate edition/release-specific behaviour against SAP Help and the target system.
+- Progress remains in the current browser/device and can be cleared from the page.
+
+### Validation gate
+
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Production build.
+- [ ] Manual desktop/mobile, English/Telugu and local persistence smoke test.
+- [ ] Functional review of question selection, mock session completion and scoring edge cases.
+
