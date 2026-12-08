@@ -13,6 +13,7 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - Phase 6: End-to-End Business Processes implemented directly on `main`; TypeScript, ESLint and production build passed. Manual review remains outstanding.
 - Phase 7: Practical Scenario Lab implemented directly on `main`; TypeScript, ESLint and production build passed. Manual review remains outstanding.
 - Phase 8: AI Tutor UI and server-side Gemini Worker adapter implemented on `main`; frontend TypeScript, ESLint and production build passed in GitHub Actions run `48075106684`. Live activation still requires Cloudflare/Gemini configuration and end-to-end validation.
+- Phase 9: YouTube Academy UI, topic tracks, local saved/watched/notes and server-side YouTube Data API Worker implemented on `main`; API-powered search requires Cloudflare/Google API configuration and end-to-end validation.
 
 ## Available learning content
 
@@ -37,6 +38,7 @@ Lessons include objectives, English/Telugu explanations, examples, exercises, qu
 - Quiz attempts and saved best scores.
 - Practical Scenario Lab with six interactive business cases, answer feedback and locally saved best scores.
 - AI Tutor interface with English/Telugu modes, six tutoring styles and relevant lesson retrieval; live answers require a separately deployed secure backend.
+- YouTube Academy with topic discovery, curated learning tracks, video/playlist search, embedded playback, saved items, watched status and personal notes. API search requires a separately deployed secure backend; direct YouTube search remains available.
 - Core lessons and local progress work without login or an AI key. The optional AI Tutor requires a separately configured server-side Gemini key and Cloudflare Worker.
 
 ## Technology and local setup
@@ -76,4 +78,4 @@ The app is a learning companion, not a connected SAP tenant or a source of live 
 
 ## Roadmap
 
-See [AI Tutor Deployment Guide](docs/AI_TUTOR_DEPLOYMENT.md), [Implementation Plan](docs/IMPLEMENTATION_PLAN.md), [Curriculum Map](docs/CURRICULUM_MAP.md), [Architecture](docs/ARCHITECTURE.md), [Security](docs/SECURITY.md) and [Phase Status](docs/PHASE_STATUS.md).
+See [YouTube Academy Setup Guide](docs/YOUTUBE_ACADEMY_SETUP.md), [AI Tutor Deployment Guide](docs/AI_TUTOR_DEPLOYMENT.md), [Implementation Plan](docs/IMPLEMENTATION_PLAN.md), [Curriculum Map](docs/CURRICULUM_MAP.md), [Architecture](docs/ARCHITECTURE.md), [Security](docs/SECURITY.md) and [Phase Status](docs/PHASE_STATUS.md).
