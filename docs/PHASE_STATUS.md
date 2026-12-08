@@ -379,7 +379,7 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ## Phase 12 — Final QA, Security & Deployment
 
-**Status: Core release-hardening changes implemented directly on `main`; automated validation is running. This is not a production sign-off.**
+**Status: Core release-hardening changes implemented directly on `main`; TypeScript, ESLint, static release checks and production build passed in GitHub Actions run `48082505011`. This is not a production sign-off.**
 
 ### Implemented
 
@@ -404,11 +404,8 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 
 ### Automated checks
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Static release checks.
-- [ ] Production build.
-- [ ] Review the final GitHub Actions run and fix any failures.
+- [x] TypeScript type-check, ESLint, static release checks and production build — passed in GitHub Actions run `48082505011`.
+- [ ] Review the deployed site and complete the manual release checklist.
 
 ### Manual release checklist
 
