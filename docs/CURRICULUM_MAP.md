@@ -76,21 +76,23 @@ This is a syllabus map, not a claim that lessons are already written. Each topic
 - Clearly identify where legal/tax advice or current statutory verification is required.
 
 ### 9. Controlling (CO)
-- CO purpose and FI integration.
-- Controlling area and organizational structure.
-- Cost elements in S/4HANA, cost centers and activity types.
-- Internal orders, statistical key figures and allocations.
-- Profit centers and segment reporting.
-- Product costing, cost component structure and variance concepts.
-- Profitability analysis / Margin Analysis and account-based CO-PA.
-- Planning, assessment, distribution, settlement and period-end close.
+- CO purpose, FI integration and controlling-area organisational structure.
+- Cost centre master data, standard hierarchy, planning and actual-cost analysis.
+- Activity types, activity prices, statistical key figures, distribution and assessment.
+- Internal orders: order types, statuses, budget awareness, settlement rules and lifecycle.
+- Profit centres, cost-centre assignments, segment reporting and reconciliation.
+- Product costing: BOM/routing inputs, activity prices, overhead, cost component structures and standard cost estimates.
+- Production-order actual costs, WIP, variance analysis and settlement.
+- Profitability Analysis: market segments, account-based and costing-based CO-PA concepts, S/4HANA Margin Analysis.
+- FI–CO integration, primary and secondary cost accounts, Universal Journal and ACDOCA.
+- Planning, allocations, settlement, reconciliation and period-end controls.
 
 ### 10. S/4HANA advanced concepts
 - Universal Journal and ACDOCA.
 - Business Partner and customer/vendor integration.
 - Ledgers, currencies, parallel valuation and document splitting.
-- Material Ledger and actual costing overview.
-- Fiori apps, embedded analytics, CDS views and reporting concepts.
+- Material Ledger, standard versus periodic actual price and actual costing overview.
+- Embedded analytics, CDS views, analytical queries, finance reporting, authorisations and performance.
 - Data migration, simplification items and compatibility views.
 - Central Finance and Group Reporting overview.
 - Extensibility and integration concepts; avoid unsupported claims about internals.
