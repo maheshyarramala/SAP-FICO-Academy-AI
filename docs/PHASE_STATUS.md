@@ -224,3 +224,33 @@ Last updated: 2026-12-08
 - Phase 6: End-to-End Business Processes — implemented; automated validation and manual review pending.
 - Later phases: Practical Scenario Lab, AI Tutor, YouTube Academy, interview preparation, Career Center and production QA.
 
+
+
+## Phase 7 — Practical Scenario Lab
+
+**Status: Implemented directly on `main`; automated validation pending. Manual browser and bilingual review remain outstanding.**
+
+### Interactive learning cases
+
+- Vendor invoice and supplier payment: expense/payable recognition and clearing.
+- Customer billing and partial receipt: receivables, incoming cash and open balance.
+- Asset acquisition and straight-line depreciation: capitalisation and annual allocation.
+- Bank statement reconciliation: bank fee posting and unmatched receipt investigation.
+- Goods receipt and GR/IR: inventory valuation and invoice timing differences.
+- Cost centre allocation and period close: allocation calculation and close controls.
+
+Each case includes a bilingual business brief, three multiple-choice decision questions, immediate answer feedback, explanations, an illustrative accounting impact summary, score and local best-score persistence. The new route is available from Scenario Lab in the Learn navigation.
+
+### Limitations
+
+- This is a deterministic educational quiz/simulation, not a SAP emulator or connected SAP tenant.
+- It does not create journal documents, run SAP configuration, calculate tax, or execute postings.
+- Examples are simplified and exact SAP accounting depends on configuration, valuation, country and release.
+- Scenario results are stored only in this browser's localStorage.
+
+### Validation gate
+
+- [ ] TypeScript type-check.
+- [ ] ESLint.
+- [ ] Production build.
+- [ ] Manually test all six cases, answer feedback, scoring, restart, persistence and English/Telugu display on desktop and mobile.
