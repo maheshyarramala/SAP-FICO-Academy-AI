@@ -11,6 +11,7 @@ A personal, beginner-first SAP S/4HANA Finance (FI) and Controlling (CO) learnin
 - Phase 4: SAP Controlling (CO) and advanced S/4HANA content implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions. Manual browser and content review remain outstanding.
 - Phase 5: SAP Configuration Academy implemented directly on `main`; automated checks passed. Manual review remains outstanding.
 - Phase 6: End-to-End Business Processes implemented directly on `main`; automated validation is pending.
+- Phase 7: Practical Scenario Lab implemented directly on `main`; automated validation is pending.
 
 ## Available learning content
 
@@ -33,6 +34,7 @@ Lessons include objectives, English/Telugu explanations, examples, exercises, qu
 - Lesson completion and dashboard progress.
 - Bookmarks and personal notes.
 - Quiz attempts and saved best scores.
+- Practical Scenario Lab with six interactive business cases, answer feedback and locally saved best scores.
 - Local browser persistence; no login or AI API key required.
 
 ## Technology and local setup
@@ -60,7 +62,7 @@ npm run build
 
 ## Learning data and privacy
 
-Lesson content is bundled with the app. Language preference, completion, bookmarks, notes and quiz scores are stored in this browser's local storage. Clearing browser site data can remove this information. It does not sync across devices yet. Do not store passwords, API secrets or sensitive information in lesson notes.
+Lesson content is bundled with the app. Language preference, completion, bookmarks, notes, quiz scores and Scenario Lab best scores are stored in this browser's local storage. Clearing browser site data can remove this information. It does not sync across devices yet. Do not store passwords, API secrets or sensitive information in lesson notes.
 
 ## Content accuracy and tax disclaimer
 
