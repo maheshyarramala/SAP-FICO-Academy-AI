@@ -124,7 +124,7 @@ Last updated: 2026-12-08
 
 ## Phase 5 — SAP Configuration Academy
 
-**Status: Implemented directly on `main`; automated validation pending. Manual browser, hands-on SAP tenant, technical-source and Telugu terminology review remain outstanding.**
+**Status: Implemented directly on `main`; TypeScript, ESLint and production build passed in GitHub Actions run `48070285522`. Manual browser, hands-on SAP tenant, technical-source and Telugu terminology review remain outstanding.**
 
 ### Thirteen bilingual configuration lessons
 
@@ -167,9 +167,9 @@ Last updated: 2026-12-08
 
 ### Validation gate
 
-- [ ] TypeScript type-check.
-- [ ] ESLint.
-- [ ] Production build.
+- [x] TypeScript type-check — passed.
+- [x] ESLint — passed.
+- [x] Production build — passed (GitHub Actions run `48070285522`).
 - [ ] Smoke-test all 44 lessons, module navigation, language toggle, quizzes, progress, bookmarks and notes.
 - [ ] Review configuration terminology, edition/release caveats and cited SAP sources.
 - [ ] Hands-on exercises require an authorised SAP training tenant; none is connected to this app.
