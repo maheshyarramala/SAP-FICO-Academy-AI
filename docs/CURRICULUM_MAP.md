@@ -1,0 +1,148 @@
+# Curriculum Map — Beginner to Advanced
+
+**Audience:** Complete beginner. No accounting or SAP experience assumed.
+**Languages:** English + Telugu explanations.
+**Edition scope:** S/4HANA On-Premise, Private Cloud, and Public Cloud. Every edition-specific lesson must label its applicability and release scope.
+
+This is a syllabus map, not a claim that lessons are already written. Each topic must be expanded into a complete lesson before being marked available.
+
+## Learning path
+
+### 1. Accounting foundations
+- What accounting is; business transactions; accounting equation.
+- Assets, liabilities, equity, income, expenses.
+- Double-entry bookkeeping; debit and credit rules.
+- Journal entries, general ledger, subsidiary ledgers, trial balance.
+- Cash vs accrual accounting; prepaid/accrued items.
+- Accounts payable and receivable concepts.
+- Bank reconciliation; fixed assets; depreciation.
+- Financial statements: balance sheet, P&L, cash flow.
+- GST/TDS awareness for Indian business examples.
+- Practice: classify transactions and prepare journal entries.
+
+### 2. ERP and SAP foundations
+- ERP concepts, business process integration, master vs transaction data.
+- SAP product landscape and S/4HANA overview.
+- SAP GUI and SAP Fiori concepts; navigation and roles.
+- Client, company, company code, business area/segment concepts.
+- Chart of accounts, fiscal year variant, posting period variant.
+- Currency, document types, number ranges, field status.
+- Organizational assignments and configuration dependencies.
+- Difference between implementation, rollout, support and upgrade projects.
+
+### 3. Financial Accounting — General Ledger (FI-GL)
+- G/L master data, account groups, reconciliation accounts.
+- Posting, document principles, parked/held documents where applicable.
+- Open item management, clearing, recurring and accrual postings.
+- Ledgers, currencies, parallel accounting and document splitting.
+- Financial statement versions and reporting.
+- Period-end close, foreign currency valuation, balance carryforward.
+- Error analysis and reconciliation.
+
+### 4. Accounts Payable (FI-AP)
+- Supplier master and Business Partner model.
+- Invoice, credit memo, down payment, outgoing payment.
+- Automatic payment process concepts and payment methods.
+- Payment terms, cash discounts, withholding tax.
+- Vendor open items, clearing, dunning context.
+- AP reconciliation and common errors.
+
+### 5. Accounts Receivable (FI-AR)
+- Customer master and Business Partner model.
+- Customer invoice, credit memo, incoming payment.
+- Dunning, disputes/collections concepts, residual and partial payments.
+- Credit management integration overview.
+- AR reconciliation and common errors.
+
+### 6. Asset Accounting (FI-AA)
+- Asset classes, master records and account determination.
+- Acquisition, capitalization, transfer, retirement and sale.
+- Depreciation areas, keys, useful life and depreciation run.
+- Asset under construction and investment measures.
+- Asset history sheet and FI integration.
+- S/4HANA asset accounting considerations and migration.
+
+### 7. Bank Accounting and cash
+- House banks, bank accounts, account symbols and payment methods.
+- Electronic bank statement concepts and posting rules.
+- Bank reconciliation, cash journal concepts, cash positioning overview.
+- Bank fees, returns, clearing and troubleshooting.
+
+### 8. India tax concepts
+- GST fundamentals and input/output tax concepts.
+- TDS/withholding tax fundamentals and process overview.
+- Tax codes, condition/tax procedure concepts, reporting dependencies.
+- India localization differences by release and deployment edition.
+- Clearly identify where legal/tax advice or current statutory verification is required.
+
+### 9. Controlling (CO)
+- CO purpose and FI integration.
+- Controlling area and organizational structure.
+- Cost elements in S/4HANA, cost centers and activity types.
+- Internal orders, statistical key figures and allocations.
+- Profit centers and segment reporting.
+- Product costing, cost component structure and variance concepts.
+- Profitability analysis / Margin Analysis and account-based CO-PA.
+- Planning, assessment, distribution, settlement and period-end close.
+
+### 10. S/4HANA advanced concepts
+- Universal Journal and ACDOCA.
+- Business Partner and customer/vendor integration.
+- Ledgers, currencies, parallel valuation and document splitting.
+- Material Ledger and actual costing overview.
+- Fiori apps, embedded analytics, CDS views and reporting concepts.
+- Data migration, simplification items and compatibility views.
+- Central Finance and Group Reporting overview.
+- Extensibility and integration concepts; avoid unsupported claims about internals.
+
+### 11. Configuration Academy
+- Enterprise structure and organizational assignments.
+- Global parameters, chart of accounts, fiscal year and posting periods.
+- Document control, field status, tolerances and posting controls.
+- G/L, AP, AR, AA, bank, tax and CO configuration dependencies.
+- On-Premise/Private Cloud: IMG/SPRO navigation and relevant activities.
+- Public Cloud: fit-to-standard, configuration activities/environment and supported configuration apps.
+- Test evidence, transport/change management differences and troubleshooting.
+- Exact configuration paths must be verified for the named release/edition.
+
+### 12. End-to-end process integration
+- Procure-to-Pay (P2P).
+- Order-to-Cash (O2C).
+- Record-to-Report (R2R).
+- Acquire-to-Retire (A2R).
+- Bank-to-Book.
+- FI-MM integration: goods receipt, invoice receipt, valuation and account determination.
+- FI-SD integration: billing, revenue, tax and customer accounting.
+- FI-CO integration: cost objects, allocations and profitability.
+- Month-end and year-end close.
+
+### 13. Implementation and support skills
+- SAP Activate, discovery, fit-to-standard and requirements workshops.
+- Business process documents and functional specifications.
+- Configuration rationale, unit testing, SIT, UAT and regression.
+- Data migration, reconciliation, cutover, go-live and hypercare.
+- Incident management, root-cause analysis, production support and SLA.
+- Change requests, transports, documentation and stakeholder communication.
+- Realistic project scenarios and ethical interview storytelling.
+
+## Lesson quality standard
+
+A lesson is not complete unless it includes:
+- Objectives, prerequisites, detailed explanation and Telugu explanation.
+- A realistic business example and worked steps.
+- Journal entries when accounting impact exists.
+- SAP execution/configuration context and deployment-edition label.
+- Verified transaction codes/Fiori apps/tables with release caveats.
+- Integration, common errors and troubleshooting.
+- Practical exercise, knowledge check, interview questions and revision notes.
+- Reliable sources, review date and verification state.
+
+## Content status vocabulary
+
+- `planned`: topic mapped, lesson not authored.
+- `draft`: lesson content being written.
+- `review-needed`: drafted but technical review pending.
+- `verified`: checked against cited authoritative sources for stated edition/release.
+- `deprecated`: no longer recommended for the stated release; retain explanatory history if useful.
+
+Never mark a topic complete solely because an AI generated an answer.
