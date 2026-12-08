@@ -422,3 +422,45 @@ Each case includes a bilingual business brief, three multiple-choice decision qu
 - [ ] If Workers are enabled: origin rejection, rate limits, provider quota and failure-path tests.
 - [ ] Dependency advisory review and lockfile.
 - [ ] SAP technical content and bilingual review.
+
+
+## Source-based content expansion — Configuring SAP S/4HANA Finance
+
+**Status: 13 original English learning lessons added directly to `main`; automated validation pending. Content status is `review-needed`, not SAP-verified.**
+
+### Source used
+
+- Stoil Jotev, *Configuring SAP S/4HANA Finance*, SAP PRESS / Rheinwerk Publishing, 2019. The uploaded PDF identifies a 748-page guide (book listing: https://www.sap-press.com/4857).
+- The academy uses original educational explanations and exercises informed by the book's chapter structure. It does not reproduce the book's prose, screenshots, tables or step-by-step copyrighted material.
+- Chapter/page references are included in each lesson's source citation for traceability.
+
+### New lessons
+
+1. Finance implementation: project preparation and approach (Chapter 1, pp. 47–57).
+2. Requirements analysis and localization fit-gap (Chapter 2, pp. 59–71).
+3. Global Finance settings: organization, ledgers and currencies (Chapter 3, pp. 73–111).
+4. General Ledger design: chart of accounts and document splitting (Chapter 4, pp. 113–130).
+5. G/L automatic postings, period-end and financial reporting (Chapter 4, pp. 131–155).
+6. Accounts Payable: Business Partner, invoices and GR/IR (Chapter 5, pp. 157–195).
+7. Accounts Receivable: customer master, billing and collections (Chapter 6, pp. 197–238).
+8. Asset Accounting: structures, account determination and depreciation (Chapter 7, pp. 239–297).
+9. Bank Accounting: house banks, payment program and bank statements (Chapter 8, pp. 299–338).
+10. Controlling: cost elements, cost centres and allocations (Chapters 9–10, pp. 341–423).
+11. Internal Orders and Profit Centre Accounting (Chapters 11–12, pp. 425–507).
+12. Profitability Analysis and Product Costing (Chapters 13–14, pp. 509–629).
+13. Group Reporting and consolidation configuration concepts (Chapter 15, pp. 631–661).
+14. Finance data migration, testing and go-live support (Chapters 16–18, pp. 663–736).
+
+### Content handling and limitations
+
+- The lessons are English-only and include objectives, structured explanations, key takeaways, practical exercises and knowledge checks.
+- The book is from 2019 and is primarily an On-Premise-era configuration guide. It is used for concepts and implementation structure, not as a current universal configuration runbook.
+- Exact IMG paths, transaction codes, Fiori app names, Public Cloud activities, tax rules and release-specific behaviours are intentionally not asserted as current unless independently verified.
+- Public Cloud and newer S/4HANA releases may differ significantly. India GST/TDS and statutory content requires current official and specialist review.
+- Lessons are marked `review-needed`; a successful build does not establish technical correctness. SAP subject-matter review against a named release/edition remains necessary.
+
+### Validation gate
+
+- [ ] TypeScript type-check, ESLint, static release checks and production build.
+- [ ] Confirm new module appears in dashboard and learning path; open every new lesson and submit its quiz.
+- [ ] Review content and source mapping with an SAP S/4HANA Finance subject-matter expert.
