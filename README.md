@@ -6,7 +6,7 @@ A personal, bilingual (English + Telugu) learning workspace for SAP Financial Ac
 
 ## What is available in the current Phase 2 branch
 
-- Six original beginner accounting lessons with English and Telugu explanations.
+- Six original beginner accounting lessons and five SAP/ERP foundation lessons with English and Telugu explanations (11 lessons total).
 - Lesson reader, learning path and practice quizzes.
 - Worked examples, practical exercises and answer explanations.
 - Local lesson completion, bookmarks, personal notes and quiz score tracking.
