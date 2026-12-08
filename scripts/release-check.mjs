@@ -12,7 +12,7 @@ for (const route of requiredRoutes) {
   if (!app.includes(`path="${route}"`)) failures.push(`Missing application route: ${route}`)
 }
 
-for (const path of ['../public/_redirects', '../public/_headers']) {
+// Cloudflare Workers uses the single-page-application asset fallback; a _redirects file would conflict with this deployment.\nfor (const path of ['../public/_headers']) {
   if (!existsSync(new URL(path, import.meta.url))) failures.push(`Missing deployment file: ${path}`)
 }
 
