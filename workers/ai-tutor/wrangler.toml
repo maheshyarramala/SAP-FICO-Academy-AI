@@ -1,0 +1,16 @@
+name = "sap-fico-academy-ai-tutor"
+main = "src/index.ts"
+compatibility_date = "2026-12-08"
+
+# Configure a Cloudflare Rate Limiting binding in the dashboard or add its
+# namespace_id after creating it. The Worker intentionally fails closed
+# until RATE_LIMITER is bound.
+# [[unsafe.bindings]]
+# name = "RATE_LIMITER"
+# type = "ratelimit"
+# namespace_id = "REPLACE_WITH_YOUR_RATE_LIMIT_NAMESPACE_ID"
+# simple = { limit = 12, period = 60 }
+
+[vars]
+ALLOWED_ORIGIN = "https://YOUR-DEPLOYED-ACADEMY-DOMAIN"
+GEMINI_MODEL = "gemini-2.0-flash"
