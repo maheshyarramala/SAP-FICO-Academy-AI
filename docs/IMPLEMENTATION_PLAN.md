@@ -4,19 +4,22 @@
 - [x] Confirm repository identity, visibility, default branch, and initial state.
 - [x] Confirm repository is empty; no existing application code or commits.
 - [x] Establish architecture, curriculum map, schema proposal, security and free-tier notes.
-- [ ] Review Phase 0 documents and approve Phase 1 scope.
 
 ## Phase 1 — Foundation and premium UI
-- Create React + TypeScript + Vite application with strict lint/type-check/build.
-- Add routing, responsive navigation, theme tokens, accessible UI primitives.
-- Create dashboard shell, course catalogue shell, settings, and local persistence foundation.
-- Add error boundaries, empty/loading states, README setup instructions, and CI.
-- No AI keys or backend credentials required.
+- [x] React + TypeScript + Vite foundation and strict checks.
+- [x] Responsive dashboard, navigation and theme.
+- [x] GitHub Actions CI; main-branch checks passed.
 
 ## Phase 2 — Accounting and SAP fundamentals
-- Deliver beginner accounting course content and SAP/ERP foundations.
-- Add lesson reader, bilingual display, search, progress, bookmarks, and notes.
-- Add foundational quizzes with explanations and review.
+- [x] Add the initial six-lesson accounting fundamentals release.
+- [x] Add bilingual English/Telugu lesson reader and language preference.
+- [x] Add lesson completion, bookmarks, notes and quiz score persistence.
+- [x] Add learning path, practice page, dashboard progress and lesson search.
+- [x] Add an introductory five-lesson SAP & ERP foundations release.
+- [ ] Expand SAP & ERP content with edition-specific configuration and process detail.
+- [ ] Expand accounting curriculum to the full planned scope.
+- [ ] Add export/restore for local learning records.
+- [ ] Validate accessibility, mobile flows, persistence and CI before merge.
 
 ## Phase 3 — Complete SAP FI
 - General Ledger, AP, AR, Asset Accounting, Bank Accounting, tax concepts for India.
@@ -28,12 +31,12 @@
 
 ## Phase 5 — Configuration Academy
 - On-Premise/Private Cloud IMG/SPRO learning where applicable.
-- Public Cloud configuration activities, CBC/ configuration environment and supported apps where applicable.
+- Public Cloud configuration activities, CBC/configuration environment and supported apps.
 - Guided configuration exercises, dependencies, validation and troubleshooting.
 
 ## Phase 6 — End-to-end business processes
 - Procure-to-Pay, Order-to-Cash, Record-to-Report, Acquire-to-Retire, Bank-to-Book.
-- FI-MM, FI-SD, FI-CO integration and period/year-end closing.
+- FI-MM, FI-SD, FI-CO integration and period/year-end close.
 
 ## Phase 7 — Practical Scenario Lab
 - Simulated vendor/customer invoices and payments, GL, assets, depreciation, bank reconciliation, valuation, CO postings, intercompany and closing.

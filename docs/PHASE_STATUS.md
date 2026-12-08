@@ -4,49 +4,58 @@ Last updated: 2026-12-08
 
 ## Phase 0 — Planning and architecture
 
-**Status: Documentation baseline committed to `main`.**
-
-Completed:
-- Repository identity, visibility, default branch and empty initial state verified.
-- Architecture proposal.
-- Implementation roadmap.
-- Beginner-to-advanced bilingual curriculum map.
-- Local-first data model and optional Supabase schema proposal.
-- Security and privacy requirements.
-- Free-tier assumptions and cost controls.
+**Status: Complete.** Documentation baseline is committed to `main`.
 
 ## Phase 1 — Foundation and premium UI
 
-**Status: Initial scaffold committed to `phase-1-foundation`; validation pending.**
+**Status: Complete and merged to `main`.**
 
-Implemented in this branch:
-- React + TypeScript + Vite project manifest and app entry.
-- Tailwind CSS v4 Vite integration and premium dark navy / electric-blue styling.
-- Responsive sidebar navigation and mobile navigation.
-- Academy dashboard with honest zero-progress states and planned module cards.
-- Route shells for Learning Path, Course Library, Practice, Scenario Lab, AI Tutor, YouTube Academy, Interview Prep, Career Center, Notes, Planner, Analytics, Reference and Settings.
-- Strict TypeScript configuration and ESLint setup.
-- GitHub Actions workflow for type-check, lint and production build.
+- React 19 + TypeScript + Vite foundation.
+- Responsive navy/electric-blue dashboard and navigation.
+- Strict TypeScript, ESLint and GitHub Actions CI.
+- Main-branch CI run `48063406393` passed dependency installation, type-check, lint and production build.
 
-Not yet implemented:
-- Real lesson content and lesson reader.
-- Local IndexedDB persistence and progress calculations.
-- Search indexing and functional language switching.
-- Supabase authentication/sync.
-- AI tutor, YouTube API integration, interview engine, job tracker CRUD.
-- Automated browser tests and deployment configuration.
+## Phase 2 — Accounting and SAP fundamentals
 
-## Validation status
+**Status: Implemented on `phase-2-learning-core`; automated validation passed. Not merged.**
 
-- GitHub source files created on feature branch.
-- Build/type-check/lint have **not yet been executed in a local runtime**.
-- CI workflow has been added; its actual run result must be checked before declaring Phase 1 verified.
-- No pull request has been opened and no changes have been merged into `main`.
+### Current authored content
+
+- Six beginner accounting lessons covering accounting purpose, accounting equation, debit/credit, journal entries, ledger/trial balance and financial statements.
+- Five SAP & ERP foundation lessons covering ERP/SAP overview, S/4HANA deployment editions, organisational structure, master vs transaction data and FI integration.
+- 11 total lesson records across the two modules.
+- English and Telugu explanations, learning objectives, examples, key takeaways, exercises, quizzes with answer explanations and further-reading links.
+- SAP lessons include edition/release caveats and are labelled draft; no universal configuration paths or unsupported T-code claims are presented.
+
+### Implemented learning features
+
+- Responsive learning path and lesson reader.
+- English/Telugu interface toggle; bilingual lesson content.
+- Search across the lesson catalogue.
+- Lesson completion tracking and dashboard progress.
+- Bookmarks and a dedicated Notes & Bookmarks page.
+- Personal lesson notes.
+- Quiz interaction, explanations and best-score tracking.
+- Browser localStorage persistence; no account or API key required.
+
+### Limitations
+
+- Local progress is browser/device-specific. No account, cloud sync, cross-device backup or export yet.
+- Content status is draft and should be reviewed against authoritative sources before use in a live SAP project.
+- This does not yet include complete FI, CO, India tax, configuration academy, end-to-end scenarios, AI tutor, YouTube integration, mock interviews or career tracker.
+- The app is a learning companion, not a connected SAP tenant or legal/tax advice service.
+
+### Validation gate
+
+- [x] TypeScript type-check — passed in GitHub Actions run `48066092388`.
+- [x] ESLint — passed in GitHub Actions run `48066092388`.
+- [x] Production build — passed in GitHub Actions run `48066092388`.
+- [ ] Manual browser smoke test for navigation, language toggle, lesson content, quizzes, completion, bookmarks and notes (not performed in this environment).
+- [ ] Review lesson terminology and Telugu translation quality before merge.
 
 ## Next actions
 
-1. Check GitHub Actions run for `phase-1-foundation`.
-2. Fix any build, type or lint failures.
-3. Add local persistence and real beginner lesson content.
-4. Add automated UI smoke tests.
-5. Review Phase 1 acceptance criteria before opening a pull request.
+1. Resolve any CI failures.
+2. Review content quality and mobile behaviour.
+3. Open a pull request only after automated checks pass.
+4. Merge Phase 2 only after the release gate is satisfied.
